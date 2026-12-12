@@ -2,7 +2,7 @@
 
 [English](README.en.md) | [Deutsch](README.md)
 
-**A free, offline label designer for the Yoto community.** Make custom card labels with cover art, text, and flexible layouts, then export a print-ready A4 sheet.
+**A free, offline label designer for the Yoto community.** Make custom card labels with cover art, text, and flexible layouts, then export a print-ready sheet.
 
 > This independent community project was created with the help of artificial intelligence (AI). It is not affiliated with or endorsed by Yoto.
 
@@ -10,7 +10,7 @@
 
 ### Design your labels
 
-- Edit nine labels together on one A4 sheet
+- Edit nine labels together on one sheet
 - Add cover images by dragging and dropping files or using the file picker
 - Automatically place covers on empty labels
 - Choose single-cover, split, grid, or freely arranged image layouts
@@ -29,7 +29,7 @@
 
 - Standard size: 54 × 85.6 mm, or a smaller option with a 0.75 mm border
 - Toggle rounded corners and crop marks
-- Export a complete A4 sheet or individual labels as PNG
+- Export a complete sheet or individual labels as PNG
 - Save print sheets as PDF or PNG at 300 or 600 dpi
 - Save projects with original images and continue editing later
 - Restore your latest work from your browser's local storage
