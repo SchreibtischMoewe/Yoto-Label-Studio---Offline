@@ -2,7 +2,7 @@
 
 [English version](README.en.md) | [Deutsche Version](README.md)
 
-**Ein kostenloser, offline nutzbarer Label-Editor für die Yoto-Community.** Gestalte eigene Kartenlabels mit Covern, Text und verschiedenen Layouts und exportiere sie als druckfertigen A4-Bogen.
+**Ein kostenloser, offline nutzbarer Label-Editor für die Yoto-Community.** Gestalte eigene Kartenlabels mit Covern, Text und verschiedenen Layouts und exportiere sie als druckfertigen Bogen.
 
 > Dieses unabhängige Community-Projekt wurde mit Unterstützung künstlicher Intelligenz (KI) erstellt. Es steht in keiner Verbindung zu Yoto und wird nicht von Yoto unterstützt.
 
@@ -10,7 +10,7 @@
 
 ### Labels gestalten
 
-- Neun Labels gemeinsam auf einem A4-Bogen bearbeiten
+- Neun Labels gemeinsam auf einem Bogen bearbeiten
 - Coverbilder per Drag-and-drop hinzufügen oder über die Dateiauswahl laden
 - Cover automatisch auf freie Labels verteilen
 - Einzelne Cover, geteilte Layouts, Raster oder frei angeordnete Bildbereiche nutzen
@@ -29,7 +29,7 @@
 
 - Standardgröße 54 × 85,6 mm oder kleinere Variante mit 0,75 mm Rand
 - Abgerundete Ecken und Schnittmarkierungen ein- oder ausschalten
-- A4-Bogen oder einzelne Labels als PNG exportieren
+- Bogen oder einzelne Labels als PNG exportieren
 - Druckbogen als PDF oder PNG in 300 oder 600 dpi speichern
 - Projekt mit Originalbildern speichern und später weiterbearbeiten
 - Letzte Bearbeitung lokal im Browser wiederherstellen
