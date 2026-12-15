@@ -5,10 +5,21 @@
 <title>Yoto Label Studio – Offline</title>
 <style>
 :root{--ink:#51433e;--accent:#a18373;--line:#ded6cf;--paper:#f7f4ef;--wash:#e8dfd3}
-*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden}body{font:14px system-ui,sans-serif;color:var(--ink);background:var(--paper);display:flex;flex-direction:column}header{flex:none;min-height:74px;padding:14px 22px;background:#fffdfb;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px;flex-wrap:wrap}h1{font-size:21px;margin:0 auto 0 0;letter-spacing:-.5px}h1 small{font:11px system-ui;display:block;letter-spacing:1.5px;text-transform:uppercase;margin-top:3px;color:#968477}button,input,select,textarea{font:inherit;color:inherit;border:1px solid var(--line);border-radius:7px;padding:8px;background:#fffdfb}button{cursor:pointer}button:hover{background:#eee5dc}button.primary{background:var(--accent);color:white;border-color:var(--accent)}button:disabled{opacity:.4;cursor:default}input:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #a18373;outline-offset:2px}main{flex:1;min-height:0;display:grid;grid-template-columns:320px minmax(0,1fr)}aside{min-height:0;overflow-y:auto;background:#fffdfb;border-right:1px solid var(--line);padding:14px 16px}details.panel{margin:0;border-bottom:1px solid var(--line)}details.panel>summary{padding:18px 0;font-weight:650;font-size:14px;cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between}details.panel>summary::after{content:'＋';font-weight:400}details.panel[open]>summary::after{content:'−'}details.panel>.panelBody{padding-bottom:20px}label{display:block;font-size:12px;margin:11px 0 5px}textarea{width:100%;min-height:65px;resize:vertical}select{max-width:100%}input[type=range]{width:100%;accent-color:var(--accent)}input[type=number]{width:78px}input[type=color]{width:42px;height:34px;padding:3px}small,.note{color:#8b7b70}.note{font-size:12px;line-height:1.6}.row{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.drop{border:1px dashed #baa18c;border-radius:9px;background:#f5efe6;padding:17px;text-align:center}.over{outline:3px dashed #b18c74!important}.library{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:12px}.asset{position:relative;min-width:0}.asset img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;cursor:grab}.more{position:absolute;right:4px;top:4px;width:25px;height:25px;padding:0;border-radius:50%;background:#fffdfbe8;font-weight:bold;font-size:17px;line-height:20px;z-index:1}.workspace{min-width:0;min-height:0;overflow:hidden;padding:18px 26px 10px;display:grid;grid-template-rows:auto minmax(0,1fr) clamp(68px,14vh,125px) auto;gap:12px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px}.stage{min-height:0;min-width:0;overflow:hidden;border-radius:14px;background:#e9e1d6;display:flex;align-items:center;justify-content:center;padding:14px}.stage-placeholder{display:none}.stage.move-free-box #preview{cursor:default}.stage.cursor-move-box #preview{cursor:grab}.stage.cursor-resize-nw #preview,.stage.cursor-resize-se #preview{cursor:nwse-resize}.stage.cursor-resize-ne #preview,.stage.cursor-resize-sw #preview{cursor:nesw-resize}.stage canvas{display:block;flex:none;background:white;box-shadow:0 12px 28px #66504422;touch-action:none;cursor:move}.strip{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;min-height:0}.thumb{position:relative;min-width:0;min-height:0;border:2px solid transparent;border-radius:8px;padding:5px 5px 20px;display:flex;align-items:center;justify-content:center;background:#e9e2da;cursor:pointer}.thumb canvas{display:block;max-width:100%;max-height:100%;object-fit:contain}.thumb>small{position:absolute;bottom:2px;font-size:10px}.thumb.active{border-color:var(--accent);background:#ddd0c2}.thumb .more{right:2px;top:2px}#status{display:none}.status{margin:0;min-height:17px;font-size:11px}.foot{font-size:10px;color:#99877a;display:flex;justify-content:space-between;gap:8px}.active{background:#aa8773!important;border-color:#aa8773!important;color:white!important}.layouts{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:12px;overflow:hidden}.layouts button{border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;background:#f6f4f1;padding:10px 6px;display:flex;align-items:center;justify-content:center}.layouts svg{width:28px;height:40px}.swatch{width:32px;height:30px;padding:0}.fields{margin-top:12px}.fields button{padding:5px 8px;font-size:12px}.menu{position:fixed;z-index:20;padding:5px;border:1px solid var(--line);border-radius:9px;background:#fffdfb;box-shadow:0 8px 30px #372c3326;min-width:220px}.menu[hidden]{display:none}.menu button{display:block;width:100%;border:0;text-align:left;border-radius:5px;font-size:13px}.menu .danger{color:#a04643}dialog{border:1px solid var(--line);border-radius:14px;padding:24px;max-width:min(620px,94vw);max-height:94vh;overflow:auto;color:var(--ink);background:#fffdfb}dialog::backdrop{background:#4d3f365e}dialog h2{font-size:18px;margin:0 0 12px}#cropCanvas{max-width:100%;max-height:48vh;display:block;touch-action:none;cursor:crosshair;margin:14px auto;background:#eee}#cropNumbers{display:flex;gap:8px;flex-wrap:wrap}.freeGrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.freeGrid input{width:100%}#zoomLabel{font-variant-numeric:tabular-nums}.badge{font-size:10px;padding:3px 6px;border-radius:10px;background:#eee4d8}
+*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden}body{font:14px system-ui,sans-serif;color:var(--ink);background:var(--paper);display:flex;flex-direction:column}header{flex:none;min-height:74px;padding:14px 22px;background:#fffdfb;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px;flex-wrap:wrap}h1{font-size:21px;margin:0 auto 0 0;letter-spacing:-.5px}h1 small{font:11px system-ui;display:block;letter-spacing:1.5px;text-transform:uppercase;margin-top:3px;color:#968477}button,input,select,textarea{font:inherit;color:inherit;border:1px solid var(--line);border-radius:7px;padding:8px;background:#fffdfb}button{cursor:pointer}button:hover{background:#eee5dc}button.primary{background:var(--accent);color:white;border-color:var(--accent)}button:disabled{opacity:.4;cursor:default}input:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #a18373;outline-offset:2px}main{flex:1;min-height:0;display:grid;grid-template-columns:320px minmax(0,1fr)}aside{min-height:0;overflow-y:auto;background:#fffdfb;border-right:1px solid var(--line);padding:14px 16px}details.panel{margin:0;border-bottom:1px solid var(--line)}details.panel>summary{padding:18px 0;font-weight:650;font-size:14px;cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between}details.panel>summary::after{content:'＋';font-weight:400}details.panel[open]>summary::after{content:'−'}details.panel>.panelBody{padding-bottom:20px}label{display:block;font-size:12px;margin:11px 0 5px}textarea{width:100%;min-height:65px;resize:vertical}select{max-width:100%}input[type=range]{width:100%;accent-color:var(--accent)}input[type=number]{width:78px}input[type=color]{width:42px;height:34px;padding:3px}small,.note{color:#8b7b70}.note{font-size:12px;line-height:1.6}.row{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.drop{border:1px dashed #baa18c;border-radius:9px;background:#f5efe6;padding:17px;text-align:center}.over{outline:3px dashed #b18c74!important}.library{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:12px}.asset{position:relative;min-width:0}.asset img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px;cursor:grab}.more{position:absolute;right:4px;top:4px;width:25px;height:25px;padding:0;border-radius:50%;background:#fffdfbe8;font-weight:bold;font-size:17px;line-height:20px;z-index:1}.workspace{min-width:0;min-height:0;overflow:hidden;padding:18px 26px 10px;display:grid;grid-template-rows:auto minmax(0,1fr) clamp(58px,9vh,84px) auto;gap:12px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px}.stage{min-height:0;min-width:0;overflow:hidden;border-radius:14px;background:#e9e1d6;display:flex;align-items:center;justify-content:center;padding:14px}.stage-placeholder{display:none}.stage canvas{display:block;flex:none;background:white;box-shadow:0 12px 28px #66504422;touch-action:none;cursor:move}.strip{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;min-height:0}.thumb{position:relative;min-width:0;min-height:0;border:2px solid transparent;border-radius:8px;padding:5px 5px 20px;display:flex;align-items:center;justify-content:center;background:#e9e2da;cursor:pointer}.thumb canvas{display:block;max-width:100%;max-height:100%;object-fit:contain}.thumb>small{position:absolute;bottom:2px;font-size:10px}.thumb.active{border-color:var(--accent);background:#ddd0c2}.thumb .more{right:2px;top:2px}#status{display:none}.status{margin:0;min-height:17px;font-size:11px}.foot{font-size:10px;color:#99877a;display:flex;justify-content:space-between;gap:8px}.active{background:#aa8773!important;border-color:#aa8773!important;color:white!important}.layouts{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:12px;overflow:hidden}.layouts button{border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;background:#f6f4f1;padding:10px 6px;display:flex;align-items:center;justify-content:center}.layouts svg{width:28px;height:40px}.swatch{width:32px;height:30px;padding:0}.fields{margin-top:12px}.fields button{padding:5px 8px;font-size:12px}.menu{position:fixed;z-index:20;padding:5px;border:1px solid var(--line);border-radius:9px;background:#fffdfb;box-shadow:0 8px 30px #372c3326;min-width:220px}.menu[hidden]{display:none}.menu button{display:block;width:100%;border:0;text-align:left;border-radius:5px;font-size:13px}.menu .danger{color:#a04643}dialog{border:1px solid var(--line);border-radius:14px;padding:24px;max-width:min(620px,94vw);max-height:94vh;overflow:auto;color:var(--ink);background:#fffdfb}dialog::backdrop{background:#4d3f365e}dialog h2{font-size:18px;margin:0 0 12px}#cropCanvas{max-width:100%;max-height:48vh;display:block;touch-action:none;cursor:crosshair;margin:14px auto;background:#eee}#cropNumbers{display:flex;gap:8px;flex-wrap:wrap}.freeGrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.freeGrid input{width:100%}#zoomLabel{font-variant-numeric:tabular-nums}.badge{font-size:10px;padding:3px 6px;border-radius:10px;background:#eee4d8}
 @media(max-width:800px){main{grid-template-columns:260px minmax(0,1fr)}header{padding:10px;gap:4px}header button{font-size:12px;padding:6px}.workspace{padding:12px;gap:8px}.strip{gap:3px}.more{width:22px;height:22px}h1{font-size:17px}}
 @media(max-width:560px){main{grid-template-columns:195px minmax(0,1fr)}aside{padding:8px}.workspace{padding:8px}.toolbar{flex-wrap:wrap}.toolbar button{font-size:11px;padding:5px}.strip{grid-template-columns:repeat(9,minmax(0,1fr));gap:1px}.thumb{padding:2px 1px 15px}.thumb .more{width:17px;height:17px;font-size:13px;right:0;top:0}.library{grid-template-columns:repeat(3,1fr)}}
+#previewMode{display:inline-block;margin-top:4px;color:#604c40;border:1px solid #d5c3b4}
+#previewMode:hover{background:#eadacc;border-color:#a18373}
+.sheet-mode #panLabel,.sheet-mode .toggle{opacity:.45}
+.sheet-mode #swapLabel{font-weight:700;color:#825f4b}
+.strip .thumb .more{opacity:0;pointer-events:none;color:var(--ink)}
+.strip .thumb.active .more,.strip .thumb:focus-within .more{opacity:1;pointer-events:auto}
+.strip .thumb.active>small{color:white}
+@media (hover:hover){.strip .thumb:hover .more{opacity:1;pointer-events:auto}}
+#previewToggle{display:none}
+#preview[hidden]{display:none}
 /* Phone and narrow-window layout */
+.stage.preview-zoomed{overflow:auto;align-items:flex-start;justify-content:flex-start}
 @media(max-width:700px){
  html,body{height:auto;min-height:100%;overflow:auto}
  body{min-height:100dvh}
@@ -18,15 +29,19 @@
  h1 small{font-size:10px}
  main{display:flex;flex-direction:column;min-height:0;overflow:visible}
  aside{order:2;overflow:visible;border-right:0;border-top:1px solid var(--line);padding:10px 14px}
- .workspace{order:1;display:grid;grid-template-rows:auto minmax(190px,42vh) auto auto;gap:9px;padding:10px;overflow:visible}
- .stage{align-self:start;height:min(42vh,360px);min-height:190px;box-shadow:0 3px 12px #51433e20}
+ .workspace{order:1;display:grid;grid-template-rows:auto clamp(190px,44vh,380px) auto auto;gap:9px;padding:10px;overflow:visible}
+ .stage{align-self:start;height:min(44vh,380px);min-height:190px;box-shadow:0 3px 12px #51433e20}
  .stage.is-pinned{position:fixed;top:0;left:0;right:0;z-index:30;height:min(36vh,300px);min-height:180px;border-radius:0 0 10px 10px}
  .stage-placeholder{display:none}
- .stage-placeholder.is-active{display:block}
+ .stage-placeholder.is-active{display:block;overflow-anchor:none}
+ .workspace.preview-collapsed{grid-template-rows:auto 56px auto auto}
+ .stage{position:relative}
+ .stage.is-collapsed{height:56px;min-height:56px;align-items:center;justify-content:center}
+ #previewToggle{display:block;position:absolute;top:5px;right:5px;z-index:1;font-size:12px;padding:5px 8px;min-height:36px}
+ .stage.is-collapsed #previewToggle{position:static}
  .toolbar{flex-wrap:wrap;justify-content:center;gap:7px}
  .toolbar button{font-size:13px;min-height:42px;padding:8px 11px}
  .stage{min-height:190px;padding:9px;border-radius:10px}
- .stage canvas{max-width:100%;max-height:100%;object-fit:contain}
  .strip{grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;min-height:64px}
  .thumb{min-height:58px;padding:3px 2px 17px;border-radius:6px}
  .thumb>small{font-size:9px}
@@ -59,7 +74,7 @@
 <details class="panel" id="panelText"><summary data-i18n="textTitle">04 · Text & Kopfzeile</summary><div class="panelBody"><label><input type="checkbox" id="headEnabled"><span data-i18n="enableHeader">Kopfzeile aktivieren</span></label><div id="headPlacementControls" hidden><label data-i18n="placement">Platzierung</label><select id="headPlacement"><option value="reserve" data-i18n="separateRow">Eigene Zeile · Motiv vollständig darunter</option><option value="overlay" data-i18n="overlay">Über dem Motiv</option></select><label data-i18n="rowHeight">Zeilenhöhe in mm</label><input id="headHeight" type="number" min="3" max="30" step=".5"></div><div id="headEditor"></div><details><summary data-i18n="freeTextFields">Freie Textfelder</summary><div class="row" style="margin-top:10px"><button id="addText" data-i18n="addText">Text hinzufügen</button><select id="textSelect" aria-label="Textfeld"></select></div><div id="textEditor"></div></details></div></details>
 <details class="panel" id="panelPaper"><summary data-i18n="paperTitle">05 · Papier & Druck</summary><div class="panelBody"><label data-i18n="paperSize">Papierformat</label><div class="row"><label><input type="radio" name="paperFormat" value="a4" checked> A4</label><label><input type="radio" name="paperFormat" value="letter"> US Letter</label></div><label><input type="checkbox" id="sizeSmall"><span data-i18n="smallSize">Kleinere Größe (0,75 mm Rand)</span></label><label><input type="checkbox" id="rounded" checked><span data-i18n="roundedCorners">Runde Ecken (3 mm)</span></label><label><input type="checkbox" id="marks" checked><span data-i18n="cropMarks">Schnittmarkierungen</span></label><p class="note" data-i18n="printInfo">Kartengröße: 54 × 85,6 mm<br><br>A4 Hochformat, 3 × 3 Labels, 5 mm Abstand.<br><br><strong>WICHTIG: Drucken mit 100 % / „Tatsächliche Größe“.</strong></p></div></details>
 <details class="panel" id="panelTips"><summary data-i18n="tipsTitle">06 · Tipps</summary><div class="panelBody"><p class="note" data-i18n="tipLaminate">Aufkleber am besten mit selbstklebender Laminierfolie schützen. Am einfachsten direkt nach dem Druck die ganze A4-Seite bekleben und glatt schaben.</p><p class="note"><span data-i18n="tipStraight">Hilfreich um gerade zu kleben: Aufkleber etwas überstehend auf Backpapier kleben und erst nur eine Seite ankleben.</span> <a href="https://www.youtube.com/watch?v=3SiEACoNsAU" target="_blank" rel="noopener noreferrer" data-i18n="watchVideo">Video ansehen</a></p><p class="note"><span data-i18n="morePixelArt">Für mehr Pixelgrafiken:</span> <a href="https://www.yotoicons.com/" target="_blank" rel="noopener noreferrer">yotoicons.com</a></p><p class="note"><span data-i18n="makePixelArt">Für eigene Pixelgrafiken:</span> <a href="https://yotopixels.com/" target="_blank" rel="noopener noreferrer">yotopixels.com</a></p></div></details>
-</aside><div class="workspace"><div class="toolbar"><div><strong id="title"></strong><br><small id="dimensions"></small></div><div class="row"><button id="single">Einzelkarte</button><button id="sheet">Ganzer Bogen</button></div></div><div class="stage" id="stage"><canvas id="preview" aria-label="Karteneditor"></canvas></div><div class="strip" id="strip"></div><p id="status" class="status" role="status">Bereit. Alles bleibt auf deinem Gerät.</p><div class="foot"><span id="saveStatus" role="status">Lokale Sicherung wird gestartet …</span><span>Offline · Version 1.0</span></div></div></main>
+</aside><div class="workspace"><div class="toolbar"><div><strong id="title"></strong><br><small id="dimensions"></small> <button type="button" id="previewMode" class="badge"></button></div><div class="row"><button id="single">Einzelkarte</button><button id="sheet">Ganzer Bogen</button></div></div><div class="stage" id="stage"><button type="button" id="previewToggle" aria-controls="preview" aria-expanded="true">Vorschau einklappen</button><canvas id="preview" aria-label="Karteneditor"></canvas></div><div class="strip" id="strip" role="group" aria-label="Kartenauswahl"></div><p id="status" class="status" role="status">Bereit. Alles bleibt auf deinem Gerät.</p><div class="foot"><span id="saveStatus" role="status">Lokale Sicherung wird gestartet …</span><span>Offline · Version 1.0</span></div></div></main>
 <input id="files" type="file" accept="image/jpeg,image/png,image/webp" multiple hidden><input id="project" type="file" accept=".yotoproject,.json" hidden><img id="printImage" alt="Druckbogen" style="display:none">
 <div id="menu" class="menu" hidden></div>
 <dialog id="dialog"><h2>A4 exportieren</h2><label>Auflösung · auch für einzelne Labels</label><select id="dpi"><option value="300">300 dpi · 2480 × 3508 Pixel</option><option value="600">600 dpi · 4961 × 7016 Pixel</option></select><div class="row" style="margin:20px 0"><button id="pdf" class="primary">PDF speichern</button><button id="png">PNG speichern</button><button id="print">Drucken</button></div><p class="note">Exakt A4. PDF mit verlustfreiem Druckbild und seitlichem Druckhinweis. Texte werden in Druckauflösung gerendert. Einzelne Labels über ihre drei Punkte herunterladen.</p><button id="close">Schließen</button></dialog>
@@ -184,14 +199,7 @@ function snapImage(f,area,disabled=false){
  if(sx.guide!==null)snapGuides.push([x+sx.guide,y,x+sx.guide,y+h]);
  if(sy.guide!==null)snapGuides.push([x,y+sy.guide,x+w,y+sy.guide]);
 }
-function snapFreeBox(f,w,h,disabled=false){
- snapGuides=[];if(!f.box)return;const off=artOffset(card(),h),ah=h-off,[x,y,p,q]=f.box,t=snapTolerance();
- if(disabled)return;
- const sx=snapAxis(x*w,p*w,w,t),sy=snapAxis(y*ah,q*ah,ah,t);
- f.box=[sx.value/w,sy.value/ah,p,q];
- if(sx.guide!==null)snapGuides.push([sx.guide,off,sx.guide,h]);
- if(sy.guide!==null)snapGuides.push([0,off+sy.guide,w,off+sy.guide]);
-}
+
 
 function drawCard(ctx,c,w,h,edit=false){
  ctx.save();ctx.beginPath();ctx.roundRect(0,0,w,h,state.settings.rounded?3:0);ctx.clip();
@@ -205,12 +213,12 @@ function drawCard(ctx,c,w,h,edit=false){
  });
  let off=artOffset(c,h);ctx.save();ctx.translate(0,off);ctx.scale(1,(h-off)/h);c.texts.forEach(t=>drawText(ctx,t,w,h));ctx.restore();
  if(c.head.enabled)drawText(ctx,c.head,w,h,true);
- if(edit&&c.layout==='free'&&c.fields[field]){let[x,y,p,q]=areas(c,w,h)[field];ctx.save();ctx.fillStyle='#fffdfb';ctx.strokeStyle='#a18373';ctx.lineWidth=.3;for(let[px,py]of [[x,y],[x+p,y],[x,y+q],[x+p,y+q]]){ctx.beginPath();ctx.arc(px,py,1.8,0,Math.PI*2);ctx.fill();ctx.stroke()}ctx.restore()}
+ if(edit&&c.layout==='free'&&c.fields[field]&&$('moveBox').checked){let[x,y,p,q]=areas(c,w,h)[field];ctx.save();ctx.fillStyle='#fffdfb';ctx.strokeStyle='#a18373';ctx.lineWidth=.3;for(let[px,py]of [[x,y],[x+p,y],[x,y+q],[x+p,y+q]]){ctx.beginPath();ctx.arc(px,py,1.8,0,Math.PI*2);ctx.fill();ctx.stroke()}ctx.restore()}
  if(edit&&drag&&snapGuides.length){ctx.save();ctx.strokeStyle='#7698a7';ctx.lineWidth=.22;ctx.setLineDash([1,.7]);for(const[x1,y1,x2,y2]of snapGuides){ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke()}ctx.restore()}
  ctx.restore();
 }
 
-function drawSheet(ctx){
+function drawSheet(ctx,editing=false){
  const [pw,ph]=paperDims();ctx.fillStyle='white';ctx.fillRect(0,0,pw,ph);
  state.cards.forEach((c,i)=>{let[x,y,w,h]=placement(i),b=0;
   ctx.save();ctx.translate(x-b,y-b);ctx.scale((w+2*b)/w,(h+2*b)/h);drawCard(ctx,c,w,h);ctx.restore();
@@ -218,19 +226,72 @@ function drawSheet(ctx){
    for(let[a,b]of [[x,y],[x+w,y],[x,y+h],[x+w,y+h]]){ctx.beginPath();ctx.moveTo(a-2,b);ctx.lineTo(a-.6,b);ctx.moveTo(a+.6,b);ctx.lineTo(a+2,b);ctx.moveTo(a,b-2);ctx.lineTo(a,b-.6);ctx.moveTo(a,b+.6);ctx.lineTo(a,b+2);ctx.stroke()}
   }
  });
+ if(editing){
+  if(sheetSwapSource)outlineSheetTarget(ctx,sheetSwapSource,'#805b48');
+  if(sheetSwapTarget)outlineSheetTarget(ctx,sheetSwapTarget,'#367b80');
+ }
+}
+let sheetSwapSource=null,sheetSwapTarget=null,previewPressTarget=null;
+function outlineSheetTarget(ctx,target,color){
+ const [x,y,w,h]=placement(target.card);
+ const [left,top,width,height]=areas(state.cards[target.card],w,h)[target.field];
+ ctx.save();
+ ctx.strokeStyle=color;
+ ctx.lineWidth=.85;
+ ctx.strokeRect(x+left+.5,y+top+.5,width-1,height-1);
+ ctx.restore();
+}
+let previewFrame=0;
+function schedulePreviewPaint(){
+ if(previewFrame)return;
+ previewFrame=requestAnimationFrame(()=>{
+  previewFrame=0;
+  renderPreview();
+ });
+}
+function renderPreview(){
+ const c=$('preview');
+ if(c.hidden)return;
+ const [w,h]=sheet?paperDims():dims();
+ const stage=$('stage');
+ const fit=Math.max(.1,Math.min((stage.clientWidth-32)/w,(stage.clientHeight-32)/h));
+ const scale=Math.max(6,fit*(window.devicePixelRatio||1));
+ const width=Math.round(w*scale),height=Math.round(h*scale);
+ if(c.width!==width)c.width=width;
+ if(c.height!==height)c.height=height;
+ const ctx=c.getContext('2d');
+ ctx.resetTransform();
+ ctx.clearRect(0,0,width,height);
+ ctx.scale(width/w,height/h);
+ if(sheet)drawSheet(ctx,true);
+ else drawCard(ctx,card(),w,h,true);
+ c.style.width=(w*fit*previewViewZoom)+'px';
+ c.style.height=(h*fit*previewViewZoom)+'px';
+ stage.classList.toggle('preview-zoomed',previewViewZoom>1.01);
 }
 function paint(){
- let[w,h]=sheet?paperDims():dims(),c=$('preview');
- const stage=$('stage'),fit=Math.max(.1,Math.min((stage.clientWidth-32)/w,(stage.clientHeight-32)/h));
- const previewScale=Math.max(6,fit*(window.devicePixelRatio||1));
- c.width=Math.round(w*previewScale);c.height=Math.round(h*previewScale);
- let ctx=c.getContext('2d');ctx.scale(c.width/w,c.height/h);sheet?drawSheet(ctx):drawCard(ctx,card(),w,h,true);
- $('strip').querySelectorAll('canvas').forEach((c,i)=>{let[w,h]=dims();c.width=Math.min(640,Math.max(240,Math.ceil((c.parentElement.clientWidth-12)*(window.devicePixelRatio||1)*2)));c.height=Math.round(c.width*h/w);let ctx=c.getContext('2d');ctx.scale(c.width/w,c.height/h);drawCard(ctx,state.cards[i],w,h);c.parentElement.classList.toggle('active',i===selected)});
+ if(previewFrame){cancelAnimationFrame(previewFrame);previewFrame=0}
+ renderPreview();
+ const c=$('preview');
+ const mode=previewDragMode();
+ c.draggable=mode==='swap';
+ const modeButton=$('previewMode');
+ modeButton.textContent=previewModeLabel(mode);
+ modeButton.disabled=sheet;
+ $('transfer').disabled=sheet;
+ $('transfer').closest('.switchRow').classList.toggle('sheet-mode',sheet);
+ const nextLabel=previewModeLabel(nextPreviewMode());
+ modeButton.title=sheet
+  ? (language==='en'?'Drag a field onto another field':'Ziehe ein Feld auf ein anderes Feld')
+  : (language==='en'?'Switch to: '+nextLabel:'Wechseln zu: '+nextLabel);
+ modeButton.setAttribute('aria-label',modeButton.textContent+'. '+modeButton.title);
+ $('strip').setAttribute('aria-label',language==='en'?'Card selection':'Kartenauswahl');
+ $('strip').querySelectorAll('canvas').forEach((c,i)=>{let[w,h]=dims();c.width=Math.min(640,Math.max(240,Math.ceil((c.parentElement.clientWidth-12)*(window.devicePixelRatio||1)*2)));c.height=Math.round(c.width*h/w);let ctx=c.getContext('2d');ctx.scale(c.width/w,c.height/h);drawCard(ctx,state.cards[i],w,h);c.parentElement.classList.toggle('active',i===selected);c.parentElement.setAttribute('aria-pressed',String(i===selected))});
  $('title').textContent=sheet?(language==='en'?'Your '+(state.settings.paper==='letter'?'US Letter':'A4')+' sheet':'Dein '+(state.settings.paper==='letter'?'US-Letter':'A4')+'-Bogen'):(language==='en'?tr('cardArea',{card:selected+1,area:field+1}):`Karte ${selected+1} · Bereich ${field+1}`);
  $('dimensions').textContent=dims().join(' × ')+' mm · '+(language==='en'?`9 labels on ${state.settings.paper==='letter'?'US Letter':'A4'}`:`9 Karten auf ${state.settings.paper==='letter'?'US Letter':'A4'}`);$('zoomLabel').textContent=Math.round(part().zoom*100)+' %';$('sheet').textContent=language==='en'?'Full sheet':'Ganzer Bogen';
  const info=document.querySelector('[data-i18n="printInfo"]');if(info)info.innerHTML=language==='en'?`Card size: 54 × 85.6 mm<br><br>${state.settings.paper==='letter'?'US Letter':'A4 portrait'}, 3 × 3 labels, 5 mm spacing.<br><br><strong>IMPORTANT: Print at 100% / “Actual size”.</strong>`:`Kartengröße: 54 × 85,6 mm<br><br>${state.settings.paper==='letter'?'US Letter':'A4-Hochformat'}, 3 × 3 Labels, 5 mm Abstand.<br><br><strong>WICHTIG: Drucken mit 100 % / „Tatsächliche Größe“.</strong>`;
  $('single').classList.toggle('active',!sheet);$('sheet').classList.toggle('active',sheet);
- c.style.width=(w*fit*previewViewZoom)+'px';c.style.height=(h*fit*previewViewZoom)+'px';stage.classList.toggle('preview-zoomed',previewViewZoom>1.01);queueSave();
+ queueSave();
 }
 function textEditor(t,container,head){
  container.innerHTML='';
@@ -265,18 +326,18 @@ function sync(){
  textIndex=Math.min(textIndex,Math.max(0,c.texts.length-1));$('textSelect').value=textIndex;$('textEditor').innerHTML='';if(c.texts[textIndex])textEditor(c.texts[textIndex],$('textEditor'),false);
  $('fields').innerHTML='';areas(c,...dims()).forEach((a,i)=>{let b=document.createElement('button');b.textContent=(language==='en'?'Area ':'Bereich ')+(i+1);b.className=i===field?'active':'';b.setAttribute('aria-pressed',String(i===field));b.onclick=()=>{field=i;sync()};$('fields').append(b)});
  document.querySelectorAll('[data-layout]').forEach(b=>b.classList.toggle('active',b.dataset.layout===c.layout));
- $('layoutName').textContent=language==='en'?tr(({single:'oneCover',vertical:'twoSide',horizontal:'twoStack',grid:'fourGrid',triple:'threeStack',grid6:'sixGrid',grid8:'eightGrid',free:'freeLayout'})[c.layout]):layoutNames[c.layout];$('sharedEnabled').checked=!!c.sharedColor;$('sharedControls').hidden=!c.sharedColor;$('sharedHint').hidden=!!c.sharedColor;$('sharedColor').value=c.sharedColor||c.sharedColorLast||'#e8ded2';$('sharedHex').value=c.sharedColor||c.sharedColorLast||'#e8ded2';$('freeControls').hidden=c.layout!=='free';$('stage').classList.toggle('move-free-box',c.layout==='free'&&$('moveBox').checked);$('preview').draggable=!(c.layout==='free'&&$('moveBox').checked);freeControls();
+ $('layoutName').textContent=layoutLabel(c.layout);$('sharedEnabled').checked=!!c.sharedColor;$('sharedControls').hidden=!c.sharedColor;$('sharedHint').hidden=!c.sharedColor;$('sharedColor').value=c.sharedColor||c.sharedColorLast||'#e8ded2';$('sharedHex').value=c.sharedColor||c.sharedColorLast||'#e8ded2';$('freeControls').hidden=c.layout!=='free';freeControls();
  let a=areas(c,...dims())[field],pal=palette(f,a[2],a[3]),bg=background(f,a[2],a[3]);$('color').value=bg;$('hex').value=bg;$('dot').style.color=bg;
  $('swatches').innerHTML='';pal.forEach((color,i)=>{let b=document.createElement('button');b.className='swatch';b.title=(language==='en'?(i?tr('coverColor'):tr('automaticColor')):(i?'Coverfarbe ':'Automatische Farbe '))+color;b.style.background=color;b.onclick=()=>change(()=>f.color=color);$('swatches').append(b)});
  document.querySelectorAll('input[name="paperFormat"]').forEach(r=>r.checked=r.value===(state.settings.paper||'a4'));$('sizeSmall').checked=state.settings.size==='small';for(let k of ['rounded','marks'])$(k).checked=state.settings[k];
- $('undo').disabled=!history.length;$('single').textContent=language==='en'?'Single card':'Einzelkarte';$('sheet').textContent=language==='en'?'Full sheet':'Ganzer Bogen';$('status').textContent=language==='en'?'Ready. Everything stays on your device.':'Bereit. Alles bleibt auf deinem Gerät.';$('saveStatus').textContent=language==='en'?'Saved on this device':'Auf diesem Gerät gesichert';paint();
+ $('undo').disabled=!history.length;$('single').textContent=language==='en'?'Single card':'Einzelkarte';$('sheet').textContent=language==='en'?'Full sheet':'Ganzer Bogen';$('status').textContent=language==='en'?'Ready. Everything stays on your device.':'Bereit. Alles bleibt auf deinem Gerät.';paint();
 }
 function library(){
  $('library').innerHTML='';state.assets.forEach(a=>{
   let d=document.createElement('div');d.className='asset';let img=document.createElement('img');img.src=a.thumb||a.data;img.alt=a.name;img.title=a.name;img.draggable=true;
   img.ondragstart=e=>e.dataTransfer.setData('text/plain',JSON.stringify({asset:a.id}));img.onclick=()=>change(()=>{part().image=a.id;part().crop=null;part()._paletteKey=null});
-  let b=document.createElement('button');b.textContent='⋯';b.className='more';b.title='Cover-Aktionen';b.onclick=e=>showMenu(b,[['Original herunterladen',()=>downloadCover(a)],['Aus Bibliothek entfernen',()=>{ 
-   if(state.cards.some(c=>c.fields.some(f=>f.image===a.id))&&!confirm('Dieses Bild auch aus den Karten entfernen?'))return;
+  let b=document.createElement('button');b.textContent='⋯';b.className='more';b.title=language==='en'?'Cover actions':'Cover-Aktionen';b.setAttribute('aria-label',b.title);b.onclick=e=>showMenu(b,[['Original herunterladen',()=>downloadCover(a)],['Aus Bibliothek entfernen',()=>{ 
+   if(state.cards.some(c=>c.fields.some(f=>f.image===a.id))&&!confirm(language==='en'?'Remove this image from the cards as well?':'Dieses Bild auch aus den Karten entfernen?'))return;
    change(()=>{state.cards.forEach(c=>c.fields.forEach(f=>{if(f.image===a.id)f.image=null}));state.assets=state.assets.filter(v=>v.id!==a.id)});library();
   }]]);d.append(img,b);$('library').append(d);
  });
@@ -306,45 +367,256 @@ function hit(e){
 }
 
 function dropOn(el,getTarget){
- el.ondragover=e=>{e.preventDefault();el.classList.add('over');if(el===$('stage')){let h=hit(e);if(h){selected=h.card;field=h.field;paint()}}};
- el.ondragleave=()=>el.classList.remove('over');
+ el.ondragover=e=>{
+  const target=getTarget(e);
+  if(!target){e.dataTransfer.dropEffect='none';el.classList.remove('over');clearSheetSwapTarget();return}
+  e.preventDefault();
+  el.classList.add('over');
+  if(sheet&&el===$('stage')&&sheetSwapSource){
+   sheetSwapTarget=target;
+   schedulePreviewPaint();
+  }
+ };
+ el.ondragleave=e=>{
+  if(el.contains(e.relatedTarget))return;
+  el.classList.remove('over');
+  if(el===$('stage'))clearSheetSwapTarget();
+ };
  el.ondrop=e=>{e.preventDefault();e.stopPropagation();el.classList.remove('over');let target=getTarget?getTarget(e):null;
+  clearSheetSwapTarget();
   if(e.dataTransfer.files.length){importFiles(e.dataTransfer.files,target);return}
   try{let data=JSON.parse(e.dataTransfer.getData('text/plain'));if(!target)return;
+   if(data.source){swapPreviewFields(data.source,target);return}
    change(()=>{if(Number.isInteger(data.cardSource)&&data.cardSource>=0&&data.cardSource<9){let i=data.cardSource,j=target.card;[state.cards[i],state.cards[j]]=[state.cards[j],state.cards[i]];if(selected===i)selected=j;else if(selected===j)selected=i;field=0;return}let dest=state.cards[target.card].fields[target.field];
     if(data.asset&&asset(data.asset)){dest.image=data.asset;dest.crop=null;dest._paletteKey=null}
-    else if(data.source){let s=data.source,src=state.cards[s.card].fields[s.field];state.cards[target.card].fields[target.field]=src;state.cards[s.card].fields[s.field]=dest}
    });
   }catch{message('Dieses Element kann nicht importiert werden.')}
  };
 }
-const preview=$('preview');preview.draggable=true;const previewPointers=new Map();let pinchStartDistance=0,pinchStartZoom=1;
-function pointerDistance(){const p=[...previewPointers.values()];return p.length<2?0:Math.hypot(p[0].x-p[1].x,p[0].y-p[1].y)}
-function setPreviewZoom(value){previewViewZoom=Math.max(1,Math.min(4,value));paint()}
-preview.ondragstart=e=>{if(card().layout==='free'&&$('moveBox').checked||!$('transfer').checked){e.preventDefault();return}let h=hit(e);if(h)e.dataTransfer.setData('text/plain',JSON.stringify({source:h}))};
+function clearSheetSwapTarget(){
+ if(!sheetSwapTarget)return;
+ sheetSwapTarget=null;
+ schedulePreviewPaint();
+}
+function swapPreviewFields(source,target){
+ if(source.card===target.card&&source.field===target.field)return;
+ const from=state.cards[source.card]?.fields[source.field];
+ const to=state.cards[target.card]?.fields[target.field];
+ if(!from||!to)return;
+ change(()=>{
+  state.cards[target.card].fields[target.field]={...from,box:to.box,_paletteKey:null};
+  state.cards[source.card].fields[source.field]={...to,box:from.box,_paletteKey:null};
+  selected=target.card;
+  field=target.field;
+ });
+}
+const preview=$('preview');
+const previewPointers=new Map();
+let pinchStartDistance=0,pinchStartZoom=1;
+
+function previewDragMode(){
+ if(sheet)return 'swap';
+ if(card().layout==='free'&&$('moveBox').checked)return 'box';
+ if($('transfer').checked)return 'swap';
+ return 'image';
+}
+function previewModeLabel(mode){
+ const labels={
+  box:['Bereich verschieben oder skalieren','Move or resize area'],
+  swap:['Felder tauschen','Swap areas'],
+  image:['Bild verschieben','Move image'],
+  select:['Karte auswählen','Select card']
+ };
+ return labels[mode][language==='en'?1:0];
+}
+function nextPreviewMode(){
+ const mode=previewDragMode();
+ if(sheet)return 'swap';
+ if(mode==='image')return 'swap';
+ if(mode==='swap'&&card().layout==='free')return 'box';
+ return 'image';
+}
+$('previewMode').onclick=()=>{
+ if(sheet)return;
+ const next=nextPreviewMode();
+ $('transfer').checked=next==='swap';
+ if(!sheet&&card().layout==='free')$('moveBox').checked=next==='box';
+ updatePreviewCursor(null);
+ sync();
+};
+
+function pointerDistance(){
+ const [first,second]=previewPointers.values();
+ return second?Math.hypot(first.x-second.x,first.y-second.y):0;
+}
+function setPreviewZoom(value){previewViewZoom=Math.max(1,Math.min(4,value));schedulePreviewPaint()}
+
+function freeCorner(e,x,y){
+ const [w,h]=dims(),rect=preview.getBoundingClientRect();
+ const [left,top,width,height]=areas(card(),w,h)[field];
+ const corners=[['nw',left,top],['ne',left+width,top],['sw',left,top+height],['se',left+width,top+height]];
+ const radius=e.pointerType==='touch'?18:10;
+ let nearest=null,best=radius;
+ for(const [name,cx,cy] of corners){
+  const distance=Math.hypot((x-cx)*rect.width/w,(y-cy)*rect.height/h);
+  if(distance<=best){nearest=name;best=distance}
+ }
+ return nearest;
+}
+
+function previewAction(e){
+ const [x,y]=point(e),mode=previewDragMode();
+ const corner=mode==='box'?freeCorner(e,x,y):null;
+ const target=corner?{card:selected,field}:hit(e);
+ if(mode==='box')return {type:corner?'resizeBox':target?'box':null,target,corner,x,y};
+ if(mode!=='image')return {type:target?mode:null,target,x,y};
+ const [w,h]=dims(),offset=artOffset(card(),h),textY=(y-offset)*h/(h-offset);
+ const t=card().texts.findLast(t=>t.text&&Math.abs(x-t.x)<18&&textY>=t.y&&textY<t.y+t.size*25.4/72*(t.text.split('\n').length+1));
+ return {type:t?'text':target?'image':null,target,t,x,y};
+}
+
+function updatePreviewCursor(action){
+ const type=action?.type,corner=action?.corner;
+ if(type==='resizeBox')preview.style.cursor=corner==='nw'||corner==='se'?'nwse-resize':'nesw-resize';
+ else if(type==='box')preview.style.cursor=drag?'grabbing':'grab';
+ else if(type==='swap'||type==='select')preview.style.cursor=type==='swap'?'grab':'pointer';
+ else preview.style.cursor=type==='image'||type==='text'?'move':'default';
+}
+
+preview.ondragstart=e=>{
+ if(previewDragMode()!=='swap'){e.preventDefault();return}
+ const source=previewPressTarget||hit(e);
+ if(!source){e.preventDefault();return}
+ e.dataTransfer.effectAllowed='move';
+ e.dataTransfer.setData('text/plain',JSON.stringify({source}));
+ if(sheet){
+  setSheetFieldDragImage(e,source);
+  sheetSwapSource=source;
+  schedulePreviewPaint();
+ }
+};
+function setSheetFieldDragImage(event,source){
+ const [cardX,cardY,w,h]=placement(source.card);
+ const [left,top,width,height]=areas(state.cards[source.card],w,h)[source.field];
+ const [paperWidth,paperHeight]=paperDims();
+ const rect=preview.getBoundingClientRect();
+ const cssX=rect.width/paperWidth,cssY=rect.height/paperHeight;
+ const image=document.createElement('canvas');
+ image.width=Math.max(1,Math.round(width*cssX));
+ image.height=Math.max(1,Math.round(height*cssY));
+ const bitmapX=preview.width/paperWidth,bitmapY=preview.height/paperHeight;
+ image.getContext('2d').drawImage(preview,
+  (cardX+left)*bitmapX,(cardY+top)*bitmapY,width*bitmapX,height*bitmapY,
+  0,0,image.width,image.height);
+ image.style.cssText='position:fixed;left:0;top:0;pointer-events:none;z-index:-1';
+ image.setAttribute('aria-hidden','true');
+ document.body.append(image);
+ const offsetX=event.clientX-rect.left-(cardX+left)*cssX;
+ const offsetY=event.clientY-rect.top-(cardY+top)*cssY;
+ event.dataTransfer.setDragImage(image,
+  Math.round(Math.max(0,Math.min(image.width-1,offsetX))),
+  Math.round(Math.max(0,Math.min(image.height-1,offsetY))));
+ setTimeout(()=>image.remove(),0);
+}
+preview.ondragend=()=>{
+ previewPressTarget=null;
+ sheetSwapSource=null;
+ sheetSwapTarget=null;
+ document.querySelectorAll('.over').forEach(el=>el.classList.remove('over'));
+ if(sheet)schedulePreviewPaint();
+};
+
 preview.onpointerdown=e=>{
- previewPointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
- if(previewPointers.size>=2){preview.setPointerCapture(e.pointerId);drag=null;pinchStartDistance=pointerDistance();pinchStartZoom=previewViewZoom;e.preventDefault();return}
- if(sheet){let h=hit(e);if(h){selected=h.card;field=h.field;sync()}preview.setPointerCapture(e.pointerId);return}
- let target=hit(e);if(target){selected=target.card;field=target.field;sync()}
- if(target&&card().layout==='free'&&$('moveBox').checked){e.preventDefault();let a=areas(card(),...dims())[field],corners=[['nw',a[0],a[1]],['ne',a[0]+a[2],a[1]],['sw',a[0],a[1]+a[3]],['se',a[0]+a[2],a[1]+a[3]]],handle=corners.find(([_,cx,cy])=>Math.hypot(point(e)[0]-cx,point(e)[1]-cy)<5);checkpoint();if(handle)drag={type:'resizeBox',corner:handle[0],...(()=>{let[x,y]=point(e);return{x,y}})(),box:[...(part().box||freeBox(field))]};else{let[x,y]=point(e);drag={type:'box',x,y,box:[...(part().box||freeBox(field))]}}preview.setPointerCapture(e.pointerId);return}
- if($('transfer').checked){preview.setPointerCapture(e.pointerId);return}
+ if(e.button!==0)return;
+ if(e.pointerType==='touch'){
+  previewPointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  preview.setPointerCapture(e.pointerId);
+  if(previewPointers.size===2){
+   if(drag){drag=null;snapGuides=[];sync()}
+   pinchStartDistance=pointerDistance();
+   pinchStartZoom=previewViewZoom;
+   e.preventDefault();
+  }
+  if(previewPointers.size>1)return;
+ }
+ if(drag)return;
+ const action=previewAction(e),{type,target,t,x,y}=action;
+ previewPressTarget=type==='swap'?target:null;
+ if(target&&(selected!==target.card||field!==target.field)){
+  selected=target.card;
+  field=target.field;
+  sync();
+ }
+ if(!type||type==='swap'||type==='select')return;
+ e.preventDefault();
+ preview.setPointerCapture(e.pointerId);
+ drag={...action,pointerId:e.pointerId,started:false};
+ if(type==='box'||type==='resizeBox')drag.box=[...(part().box||freeBox(field))];
+ else {
+  const item=t||part();
+  drag.ox=item.x;
+  drag.oy=item.y;
+ }
+ updatePreviewCursor(drag);
+};
+
+preview.onpointermove=e=>{
+ if(previewPointers.has(e.pointerId)){
+  previewPointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(previewPointers.size>1){
+   if(pinchStartDistance>0)setPreviewZoom(pinchStartZoom*pointerDistance()/pinchStartDistance);
+   return;
+  }
+ }
+ if(!drag){updatePreviewCursor(previewAction(e));return}
+ if(drag.pointerId!==e.pointerId)return;
+ const [x,y]=point(e),[w,h]=dims(),artHeight=h-artOffset(card(),h);
+ const dx=x-drag.x,dy=y-drag.y;
+ if(!drag.started){
+  const rect=preview.getBoundingClientRect();
+  if(Math.hypot(dx*rect.width/w,dy*rect.height/h)<2)return;
+  checkpoint();
+  drag.started=true;
+ }
+ if(drag.type==='text'){
+  drag.t.x=Math.max(0,Math.min(w,drag.ox+dx));
+  drag.t.y=Math.max(0,Math.min(h,drag.oy+dy*h/artHeight));
+  snapText(drag.t,w,h,e.altKey);
+ }else if(drag.type==='box'){
+  const [left,top,width,height]=drag.box;
+  part().box=[Math.max(0,Math.min(1-width,left+dx/w)),Math.max(0,Math.min(1-height,top+dy/artHeight)),width,height];
+ }else if(drag.type==='resizeBox'){
+  const min=.03;
+  let [left,top,width,height]=drag.box;
+  let right=left+width,bottom=top+height;
+  if(drag.corner.includes('w'))left=Math.max(0,Math.min(right-min,left+dx/w));
+  else right=Math.min(1,Math.max(left+min,right+dx/w));
+  if(drag.corner.includes('n'))top=Math.max(0,Math.min(bottom-min,top+dy/artHeight));
+  else bottom=Math.min(1,Math.max(top+min,bottom+dy/artHeight));
+  part().box=[left,top,Math.max(min,right-left),Math.max(min,bottom-top)];
+ }else{
+  const area=areas(card(),w,h)[field],image=part();
+  image.x=Math.max(-2,Math.min(2,drag.ox+dx/area[2]));
+  image.y=Math.max(-2,Math.min(2,drag.oy+dy/area[3]));
+  snapImage(image,area,e.altKey);
+ }
+ schedulePreviewPaint();
+};
+
+preview.onpointerup=preview.onpointercancel=preview.onlostpointercapture=e=>{
+ if(!sheetSwapSource)previewPressTarget=null;
+ previewPointers.delete(e.pointerId);
+ if(previewPointers.size<2)pinchStartDistance=0;
+ if(drag?.pointerId!==e.pointerId)return;
+ const changed=drag.started;
+ drag=null;
  snapGuides=[];
- let[x,y]=point(e),off=artOffset(card(),dims()[1]),ty=(y-off)*dims()[1]/(dims()[1]-off),t=card().texts.findLast(t=>Math.abs(x-t.x)<18&&ty>=t.y&&ty<t.y+t.size*25.4/72*(t.text.split('\n').length+1));
- checkpoint();if(t)drag={type:'text',t,x,y,ox:t.x,oy:t.y};else{if(!target)return;drag={type:'image',x,y,ox:part().x,oy:part().y}}preview.setPointerCapture(e.pointerId)
+ if(changed)sync();
+ updatePreviewCursor(e.type==='pointerup'?previewAction(e):null);
 };
-preview.onpointermove=e=>{if(previewPointers.has(e.pointerId))previewPointers.set(e.pointerId,{x:e.clientX,y:e.clientY});if(previewPointers.size>=2){setPreviewZoom(pinchStartZoom*pointerDistance()/Math.max(1,pinchStartDistance));return}if(!drag)return;let[x,y]=point(e),[w,h]=dims();if(drag.type==='box'){let b=drag.box,off=artOffset(card(),h),ah=h-off;part().box=[Math.max(0,Math.min(1-b[2],b[0]+(x-drag.x)/w)),Math.max(0,Math.min(1-b[3],b[1]+(y-drag.y)/ah)),b[2],b[3]];paint();return}
- if(drag.type==='text'){drag.t.x=Math.max(0,Math.min(w,drag.ox+x-drag.x));drag.t.y=Math.max(0,Math.min(h,drag.oy+(y-drag.y)*h/(h-artOffset(card(),h))));snapText(drag.t,w,h,e.altKey)}
- else if(drag.type==='box'){let b=drag.box;part().box=[Math.max(0,Math.min(1-b[2],b[0]+(x-drag.x)/w)),Math.max(0,Math.min(1-b[3],b[1]+(y-drag.y)/(h-artOffset(card(),h)))),b[2],b[3]];snapFreeBox(part(),w,h,e.altKey)}
- else if(drag.type==='resizeBox'){let [bx,by,bw,bh]=drag.box,min=.03,nx=Math.max(0,Math.min(1,(x/w))),ny=Math.max(0,Math.min(1,(y-artOffset(card(),h))/(h-artOffset(card(),h)))),left=bx,right=bx+bw,top=by,bottom=by+bh;if(drag.corner.includes('w'))left=Math.min(nx,right-min);else right=Math.max(nx,left+min);if(drag.corner.includes('n'))top=Math.min(ny,bottom-min);else bottom=Math.max(ny,top+min);left=Math.max(0,left);top=Math.max(0,top);right=Math.min(1,right);bottom=Math.min(1,bottom);part().box=[left,top,Math.max(min,right-left),Math.max(min,bottom-top)]}
- else{let a=areas(card(),w,h)[field];part().x=Math.max(-2,Math.min(2,drag.ox+(x-drag.x)/a[2]));part().y=Math.max(-2,Math.min(2,drag.oy+(y-drag.y)/a[3]));snapImage(part(),a,e.altKey)}paint();
-};
-preview.onpointerup=preview.onpointercancel=e=>{previewPointers.delete(e.pointerId);if(previewPointers.size<2)pinchStartDistance=0;if(drag){drag=null;snapGuides=[];sync()}};
-preview.addEventListener('mousedown',e=>{if(sheet||card().layout!=='free'||!$('moveBox').checked||e.button!==0)return;const target=hit(e);if(!target)return;e.preventDefault();selected=target.card;field=target.field;const[x,y]=point(e),a=areas(card(),...dims())[field],corners=[['nw',a[0],a[1]],['ne',a[0]+a[2],a[1]],['sw',a[0],a[1]+a[3]],['se',a[0]+a[2],a[1]+a[3]]],handle=corners.find(([_,cx,cy])=>Math.hypot(x-cx,y-cy)<6);checkpoint();drag=handle?{type:'resizeBox',corner:handle[0],x,y,box:[...(part().box||freeBox(field))]}:{type:'box',x,y,box:[...(part().box||freeBox(field))]}});
-// Mouse fallback for free-area transforms: canvas redraws can interrupt pointer capture in some browsers.
-window.addEventListener('mousemove',e=>{if(!drag||!['box','resizeBox'].includes(drag.type)||card().layout!=='free'||!$('moveBox').checked)return;let[x,y]=point(e),[w,h]=dims(),off=artOffset(card(),h),ah=h-off;if(drag.type==='box'){let b=drag.box;part().box=[Math.max(0,Math.min(1-b[2],b[0]+(x-drag.x)/w)),Math.max(0,Math.min(1-b[3],b[1]+(y-drag.y)/ah)),b[2],b[3]]}else{let[bx,by,bw,bh]=drag.box,min=.03,nx=x/w,ny=(y-off)/ah,left=bx,right=bx+bw,top=by,bottom=by+bh;if(drag.corner.includes('w'))left=Math.min(nx,right-min);else right=Math.max(nx,left+min);if(drag.corner.includes('n'))top=Math.min(ny,bottom-min);else bottom=Math.max(ny,top+min);left=Math.max(0,left);top=Math.max(0,top);right=Math.min(1,right);bottom=Math.min(1,bottom);part().box=[left,top,Math.max(min,right-left),Math.max(min,bottom-top)]}paint()});
-window.addEventListener('mouseup',()=>{if(drag&&['box','resizeBox'].includes(drag.type)){drag=null;sync()}});
-preview.onwheel=e=>{if(sheet)return;e.preventDefault();checkpoint();part().zoom=snapZoom(part().zoom+(e.deltaY<0?.05:-.05));sync()};
+preview.onpointerleave=()=>{if(!drag)updatePreviewCursor(null)};
+$('transfer').addEventListener('change',()=>paint()); 
+preview.onwheel=e=>{if(sheet||e.ctrlKey)return;e.preventDefault();checkpoint();part().zoom=snapZoom(part().zoom+(e.deltaY<0?.05:-.05));sync()};
 document.addEventListener('wheel',e=>{if(!e.ctrlKey)return;e.preventDefault();if($('stage').contains(e.target))setPreviewZoom(previewViewZoom*(e.deltaY<0?1.12:.89))},{capture:true,passive:false});
 dropOn($('stage'),hit);dropOn($('drop'));
 document.body.addEventListener('dragover',e=>e.preventDefault());document.body.addEventListener('drop',e=>{e.preventDefault();if(e.dataTransfer.files.length)importFiles(e.dataTransfer.files)});
@@ -353,11 +625,12 @@ $('mode').onchange=()=>change(()=>{part().mode=$('mode').value;part().zoom=1;par
 $('cropReset').onclick=()=>change(()=>{part().zoom=1;part().x=part().y=0});$('remove').onclick=()=>change(()=>part().image=null);
 $('color').onfocus=checkpoint;$('color').oninput=()=>{part().color=$('color').value;$('hex').value=part().color;paint()};$('hex').onchange=()=>{if(/^#[0-9a-f]{6}$/i.test($('hex').value))change(()=>part().color=$('hex').value);else{message('Bitte #RRGGBB eingeben.');sync()}};$('autoColor').onclick=()=>change(()=>part().color=null);
 $('headEnabled').onchange=()=>change(()=>card().head.enabled=$('headEnabled').checked);$('addText').onclick=()=>change(()=>{card().texts.push({...textNew(),text:'Dein Text',x:dims()[0]/2});textIndex=card().texts.length-1});$('textSelect').onchange=()=>{textIndex=+$('textSelect').value;sync()};
-$('reset').onclick=()=>{if(confirm('Alle Labels und die Bildbibliothek zurücksetzen?')){change(()=>{state.cards=Array.from({length:9},cardNew);state.assets=[];field=0;textIndex=0});library();flushSave()}};
+$('reset').onclick=()=>{if(confirm(language==='en'?'Reset all labels and the cover library?':'Alle Labels und die Bildbibliothek zurücksetzen?')){change(()=>{state.cards=Array.from({length:9},cardNew);state.assets=[];field=0;textIndex=0});library();flushSave()}};
 $('undo').onclick=async()=>{if(!history.length||busy)return;busy=true;try{let previous=JSON.parse(history[history.length-1]),map=await hydrate(previous);history.pop();state=previous;images=map;field=0;textIndex=0;library();sync()}catch(e){message(e.message)}finally{busy=false}};
 document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key==='z'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();$('undo').click()}});
  document.querySelectorAll('input[name="paperFormat"]').forEach(r=>r.onchange=()=>change(()=>state.settings.paper=r.value));$('sizeSmall').onchange=()=>change(()=>state.settings.size=$('sizeSmall').checked?'small':'normal');for(let k of ['rounded','marks'])$(k).onchange=()=>change(()=>state.settings[k]=$(k).checked);
- $('single').onclick=()=>{sheet=false;paint()};$('sheet').onclick=()=>{sheet=true;paint()};
+ $('single').onclick=()=>{sheet=false;previewPressTarget=null;updatePreviewCursor(null);paint()};
+ $('sheet').onclick=()=>{sheet=true;previewPressTarget=null;updatePreviewCursor(null);paint()};
 function download(blob,name){let u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),30000)}
 $('save').onclick=()=>{download(new Blob([JSON.stringify(state)],{type:'application/json'}),'Yoto-Bogen.yotoproject');message('Projekt mit allen Originalbildern gespeichert.')};$('open').onclick=()=>$('project').click();
 function normalize(s){
@@ -383,7 +656,7 @@ function validate(s){
  if(!['normal','small'].includes(s.settings?.size))throw Error('Ungültige Druckeinstellungen.');if(s.settings.paper!==undefined&&!['a4','letter'].includes(s.settings.paper))throw Error('Ungültige Druckeinstellungen.');return normalize(s);
 }
 
-$('project').onchange=async e=>{let file=e.target.files[0];if(!file||busy)return;busy=true;try{let next=validate(JSON.parse(await file.text())),map=await hydrate(next);checkpoint();state=next;images=map;field=0;textIndex=0;library();sync();message('Projekt vollständig geladen.')}catch(err){message('Laden fehlgeschlagen: '+err.message)}finally{busy=false;e.target.value=''}};
+$('project').onchange=async e=>{let file=e.target.files[0];if(!file||busy)return;busy=true;try{let next=validate(JSON.parse(await file.text())),map=await hydrate(next);history.length=0;state=next;images=map;selected=0;field=0;textIndex=0;library();sync();flushSave();message('Projekt vollständig geladen.')}catch(err){message('Laden fehlgeschlagen: '+err.message)}finally{busy=false;e.target.value=''}};
 function exportCanvas(dpi,printHint=false){let[ pw,ph]=paperDims(),c=document.createElement('canvas');c.width=Math.round(pw/25.4*dpi);c.height=Math.round(ph/25.4*dpi);let ctx=c.getContext('2d');ctx.scale(c.width/pw,c.height/ph);drawSheet(ctx);if(printHint){ctx.save();ctx.translate(8,ph-71);ctx.rotate(-Math.PI/2);ctx.fillStyle='#6c6059';ctx.font='2.8px Arial';ctx.fillText(language==='en'?'Do NOT fit to page. Print at 100% / Actual size.':'NICHT an Seite anpassen, sondern 100% drucken.',0,0);ctx.restore()}return c}
 function pngBlob(c){return new Promise((resolve,reject)=>c.toBlob(b=>b?resolve(b):reject(Error('PNG-Export fehlgeschlagen.')),'image/png'))}
 async function pdfBlob(c){
@@ -404,15 +677,20 @@ async function pdfBlob(c){
 async function doExport(kind){
  if(busy)return;busy=true;message(language==='en'?'Rendering print sheet at full resolution …':'Druckbogen wird in voller Auflösung berechnet …');
  try{await document.fonts.ready;await new Promise(r=>setTimeout(r,80));let dpi=+$('dpi').value,c=exportCanvas(dpi,kind==='pdf');
-  if(kind==='png')download(await pngBlob(c),`Yoto-A4-${dpi}dpi.png`);
-  if(kind==='pdf')download(await pdfBlob(c),`Yoto-A4-${dpi}dpi.pdf`);
+  const format=state.settings.paper==='letter'?'US-Letter':'A4';
+  if(kind==='png')download(await pngBlob(c),`Yoto-${format}-${dpi}dpi.png`);
+  if(kind==='pdf')download(await pdfBlob(c),`Yoto-${format}-${dpi}dpi.pdf`);
   if(kind==='print'){let img=$('printImage'),[pw,ph]=paperDims();document.documentElement.style.setProperty('--print-width',pw+'mm');document.documentElement.style.setProperty('--print-height',ph+'mm');img.src=c.toDataURL('image/png');await img.decode();window.print()}
   c.width=c.height=1;message(language==='en'?'Done. Select 100% / Actual size when printing.':'Fertig. Beim Drucken 100 % / Tatsächliche Größe wählen.');
  }catch(e){message((language==='en'?'Export error: ':'Exportfehler: ')+e.message)}finally{busy=false}
 }
-$('export').onclick=()=>$('dialog').showModal();$('close').onclick=()=>$('dialog').close();for(let k of ['pdf','png','print'])$(k).onclick=()=>doExport(k);
+$('export').onclick=()=>{translateExportDialog();$('dialog').showModal()};$('close').onclick=()=>$('dialog').close();for(let k of ['pdf','png','print'])$(k).onclick=()=>doExport(k);
 /* V2 editor extensions */
 const layoutNames={single:'Ein Cover',vertical:'Zwei nebeneinander',horizontal:'Zwei untereinander',grid:'Vierer-Grid',triple:'Drei untereinander',grid6:'Sechser-Grid',grid8:'Achter-Grid',free:'Freies Layout'};
+function layoutLabel(layout){
+ const englishKeys={single:'oneCover',vertical:'twoSide',horizontal:'twoStack',grid:'fourGrid',triple:'threeStack',grid6:'sixGrid',grid8:'eightGrid',free:'freeLayout'};
+ return language==='en'?tr(englishKeys[layout]):layoutNames[layout];
+}
 function icon(layout){let cells=[],w=24,h=36,x=3,y=2;if(layout==='free')return '<svg viewBox="0 0 30 40" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="2" width="24" height="36" rx="2"/><rect x="6" y="6" width="12" height="12"/><rect x="13" y="21" width="10" height="13"/></svg>';let cols=['vertical','grid','grid6','grid8'].includes(layout)?2:1,rows=layout==='horizontal'||layout==='grid'?2:layout==='triple'||layout==='grid6'?3:layout==='grid8'?4:1;cells.push(`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="2"/>`);for(let i=1;i<cols;i++)cells.push(`<path d="M${x+w*i/cols} ${y}v${h}"/>`);for(let i=1;i<rows;i++)cells.push(`<path d="M${x} ${y+h*i/rows}h${w}"/>`);return '<svg viewBox="0 0 30 40" fill="none" stroke="currentColor" stroke-width="1.8">'+cells.join('')+'</svg>'}
 for(let layout of Object.keys(layoutNames)){let b=document.createElement('button');b.dataset.layout=layout;b.innerHTML=icon(layout);b.title=layoutNames[layout];b.setAttribute('aria-label',layoutNames[layout]);b.onclick=()=>change(()=>{card().layout=layout;field=0;if(layout==='free'){let last=card().fields.findLastIndex(f=>!!f.image);card().freeCount=Math.max(2,last+1)}});$('layouts').append(b)}
 for(let i=0;i<9;i++){let b=document.createElement('div');b.className='thumb';b.tabIndex=0;b.draggable=true;b.title='Label '+(i+1)+' · zum Tauschen auf ein anderes Label ziehen';b.ondragstart=e=>{selected=i;sync();e.dataTransfer.effectAllowed='move';e.dataTransfer.setData('text/plain',JSON.stringify({cardSource:i}));b.classList.add('dragging')};b.ondragend=()=>{b.classList.remove('dragging');document.querySelectorAll('.over').forEach(el=>el.classList.remove('over'))};b.setAttribute('role','button');b.setAttribute('aria-label','Label '+(i+1));let c=document.createElement('canvas'),n=document.createElement('small'),menu=document.createElement('button');n.textContent=String(i+1).padStart(2,'0');menu.className='more';menu.textContent='⋯';menu.title='Aktionen für Label '+(i+1);menu.setAttribute('aria-label',menu.title);menu.onclick=e=>{e.stopPropagation();showMenu(menu,[['Label als PNG herunterladen',()=>downloadLabel(i)],['Auf alle freien Labels setzen',()=>applyFree(i)],['Label löschen',()=>change(()=>{state.cards[i]=cardNew();if(i===selected){field=0;textIndex=0}})]])};b.append(c,n,menu);b.onclick=()=>{selected=i;field=0;sync()};b.onkeydown=e=>{if(e.target===b&&['Enter',' '].includes(e.key)){e.preventDefault();selected=i;field=0;sync()}};dropOn(b,()=>({card:i,field:0}));$('strip').append(b)}
@@ -430,16 +708,6 @@ $('sharedEnabled').onchange=()=>change(()=>{
 });
 $('sharedColor').onfocus=checkpoint;$('sharedColor').oninput=()=>{card().sharedColor=card().sharedColorLast=$('sharedColor').value;$('sharedHex').value=card().sharedColor;paint()};
 $('sharedHex').onchange=()=>{if(/^#[0-9a-f]{6}$/i.test($('sharedHex').value))change(()=>card().sharedColor=card().sharedColorLast=$('sharedHex').value);else{message('Bitte #RRGGBB eingeben.');sync()}};
-$('reset').addEventListener('click',()=>{if(language==='en'&&confirm('Reset all labels and the cover library?')){change(()=>{state.cards=Array.from({length:9},cardNew);state.assets=[];field=0;textIndex=0});library();flushSave()}});
-$('save').addEventListener('click',()=>{if(language==='en'){download(new Blob([JSON.stringify(state)],{type:'application/json'}),'Yoto-Sheet.yotoproject');message(tr('projectSaved'))}});
-$('hex').addEventListener('change',()=>{if(language==='en'&&$('hex').value&&!/^#[0-9a-f]{6}$/i.test($('hex').value))message(tr('enterHex'))});
-$('sharedHex').addEventListener('change',()=>{if(language==='en'&&$('sharedHex').value&&!/^#[0-9a-f]{6}$/i.test($('sharedHex').value))message(tr('enterHex'))});
-$('cropOpen').addEventListener('click',()=>{if(language==='en'&&!part().image)message(tr('addCoverFirst'))});
-$('cropOpen').addEventListener('click',()=>{if(language==='en')setTimeout(()=>{if($('cropDialog').open){$('cropDialog').querySelector('h2').textContent='Crop cover';$('cropDialog').querySelector('.note').textContent='Drag a rectangle around the part of the image you want to keep. The rest is hidden; the original stays intact.';$('cropApply').textContent='Apply crop';$('cropFull').textContent='Full image';$('cropCancel').textContent='Cancel';cropNumbers()}},0)});
-$('cropDialog').addEventListener('close',()=>{if(language==='en')$('cropDialog').querySelector('.note').textContent='Drag a rectangle around the part of the image you want to keep. The rest is hidden; the original stays intact.'});
-$('reset').addEventListener('click',()=>{if(language==='en')setTimeout(()=>{if($('status').textContent==='Alle Labels und die Bildbibliothek zurücksetzen?')$('status').textContent='Reset all labels and the cover library?'},0)});
-$('project').addEventListener('change',()=>{if(language==='en')setTimeout(()=>{let s=$('status').textContent;for(const [a,b]of [['Projekt vollständig geladen.',tr('projectLoaded')],['Laden fehlgeschlagen: ',tr('loadError')]])if(s.startsWith(a)){$('status').textContent=b+s.slice(a.length);break}},0)});
-$('export').addEventListener('click',()=>{if(language==='en')setTimeout(()=>{const d=$('dialog');d.querySelector('h2').textContent='Export A4';d.querySelector('label').textContent='Resolution · also for individual labels';$('pdf').textContent='Save PDF';$('png').textContent='Save PNG';$('print').textContent='Print';$('close').textContent='Close';d.querySelector('.note').textContent='Exact A4 size. The PDF contains a lossless print image and a printing note along the side. Text is rendered at print resolution. Download individual labels using their three-dot menus.'},0)});
 $('headPlacement').onchange=()=>change(()=>card().head.placement=$('headPlacement').value);
 $('headHeight').onchange=()=>change(()=>card().head.height=Math.max(3,Math.min(30,+$('headHeight').value||10)));
 $('moveBox').addEventListener('change',()=>sync());
@@ -458,67 +726,224 @@ $('cropFull').onclick=()=>{cropDraft={x:0,y:0,w:1,h:1};cropPaint()};$('cropCance
 $('cropApply').onclick=()=>{change(()=>{cropTarget.crop=copy(cropDraft);cropTarget._paletteKey=null;cropTarget.zoom=1;cropTarget.x=cropTarget.y=0});$('cropDialog').close()};
 const messageKeys={'Dein zuletzt lokal gesicherter Bogen wurde wiederhergestellt.':'restore','Eine eingebettete Schrift konnte nicht geladen werden.':'fontFailed','Bitte JPEG, PNG oder WebP verwenden.':'fileFormat','Dieses Element kann nicht importiert werden.':'invalidDrop','Bitte #RRGGBB eingeben.':'invalidColor','Projekt vollständig geladen.':'projectLoaded','Projekt mit allen Originalbildern gespeichert.':'projectSaved'};
 const languageKey='yoto-label-studio-language';let language='de';
-function tr(key,values={}){const strings={switchToEnglish:'Switch to English',switchToGerman:'Switch to German',reset:'Reset',open:'Open project',save:'Save project',undo:'Undo',export:'Export / Print',coversTitle:'01 · Covers',dropCovers:'Drop covers here',chooseImages:'Choose images',autoFill:'Automatically fill empty labels',layoutTitle:'02 · Layout',addArea:'＋ Add image area',moveArea:'Move image area directly',sharedBackground:'Shared card background',imageTitle:'03 · Edit image',fitMode:'Fit mode',fillMode:'Color Fill · show entire cover',cropMode:'Crop to Fit · fill the area',zoom:'Zoom',resetPosition:'Reset position',crop:'Crop',removeImage:'Remove image',imageHelp:'Drag the image to move it; use the mouse wheel to zoom. Zoom snaps at 100%. Edges and the center snap while moving. Hold Alt to disable snapping. You can adjust the crop at any time.',panImage:'Move image',swapAreas:'Swap areas',backgroundColor:'Background color',autoColor:'Automatic color',sharedHint:'The shared card background takes priority.',textTitle:'04 · Text & Header',enableHeader:'Enable header',placement:'Placement',separateRow:'Separate row · image starts below',overlay:'Over the image',rowHeight:'Row height in mm',freeTextFields:'Free text boxes',addText:'Add text',paperTitle:'05 · Paper & Print',paperSize:'Paper size',smallSize:'Smaller size (0.75 mm border)',roundedCorners:'Rounded corners (3 mm)',cropMarks:'Crop marks',tipsTitle:'06 · Tips',tipLaminate:'Protect stickers with self-adhesive laminating film. The easiest way is to cover the entire A4 sheet just after printing and smooth it out with a scraper.',tipStraight:'For straighter placement: stick the label slightly over the edge of baking paper, then attach just one side first.',watchVideo:'Watch video',morePixelArt:'More pixel art:',makePixelArt:'Create your own pixel art:',oneCover:'Single cover',twoSide:'Two side by side',twoStack:'Two stacked',fourGrid:'Four-image grid',threeStack:'Three stacked',sixGrid:'Six-image grid',eightGrid:'Eight-image grid',freeLayout:'Free layout',leftPct:'Left %',topPct:'Top %',widthPct:'Width %',heightPct:'Height %',area:'Area',textBox:'Text box',headerText:'Enter header text',enterText:'Enter text',fontSize:'Font size in pt',bold:'Bold',left:'Left',center:'Center',right:'Right',customBackground:'Custom background',dragPosition:'Drag text or enter its position in mm. Text snaps at the vertical center of the card. Hold Alt to disable snapping:',deleteText:'Delete text',headerAlignment:'Header alignment',alignHeader:'Align header',top:'Top',middle:'Middle',bottom:'Bottom',cropDialog:'Crop cover',applyCrop:'Apply crop',fullImage:'Full image',cancel:'Cancel',printInfoA4:'Card size: 54 × 85.6 mm<br><br>A4 portrait, 3 × 3 labels, 5 mm spacing.<br><br><strong>IMPORTANT: Print at 100% / “Actual size”.</strong>',printInfoLetter:'Card size: 54 × 85.6 mm<br><br>US Letter, 3 × 3 labels, 5 mm spacing.<br><br><strong>IMPORTANT: Print at 100% / “Actual size”.</strong>',fileFormat:'Please use JPEG, PNG, or WebP.',invalidColor:'Please enter a valid #RRGGBB color.',imageRequired:'Add a cover to this area first.',projectSaved:'Project saved with all original images.',projectLoaded:'Project loaded successfully.',unknownProject:'Unknown project format.',invalidImage:'Invalid image.',invalidCard:'Invalid card.',invalidFreeAreas:'Invalid free image areas.',invalidHeaderHeight:'Invalid header height.',invalidHeaderAlign:'Invalid vertical header alignment.',invalidHeaderPlacement:'Invalid header placement.',invalidImageSettings:'Invalid image settings.',invalidCrop:'Invalid crop.',invalidAreaError:'Invalid image area.',invalidText:'Invalid text.',invalidSavedColor:'Invalid saved background color.',invalidPrintSettings:'Invalid print settings.',restore:'Your most recently saved sheet was restored.',fontFailed:'An embedded font could not be loaded.',printRendering:'Rendering print sheet at full resolution …',printFinished:'Done. Select 100% / Actual size when printing.'};return strings[key]||key}
-const translations={en:{edition:'Offline · A4 Edition',reset:'Reset',open:'Open project',save:'Save project',undo:'Undo',export:'Export / Print',coversTitle:'01 · Covers',dropCovers:'Drop covers here',chooseImages:'Choose images',autoFill:'Automatically fill empty labels',layoutTitle:'02 · Layout',addArea:'＋ Add image area',moveArea:'Move image area directly',sharedBackground:'Shared card background',imageTitle:'03 · Edit image',fitMode:'Fit mode',fillMode:'Color Fill · show entire cover',cropMode:'Crop to Fit · fill the area',zoom:'Zoom',resetPosition:'Reset position',crop:'Crop',removeImage:'Remove image',imageHelp:'Drag the image to move it; use the mouse wheel to zoom. Zoom snaps at 100%. Edges and the center snap while moving. Hold Alt to disable snapping. You can adjust the crop at any time.',panImage:'Move image',swapAreas:'Swap areas',backgroundColor:'Background color',autoColor:'Automatic color',sharedHint:'The shared card background takes priority.',textTitle:'04 · Text & Header',enableHeader:'Enable header',placement:'Placement',separateRow:'Separate row · image starts below',overlay:'Over the image',rowHeight:'Row height in mm',freeTextFields:'Free text boxes',addText:'Add text',paperTitle:'05 · Paper & Print',paperSize:'Paper size',smallSize:'Smaller size (0.75 mm border)',roundedCorners:'Rounded corners (3 mm)',cropMarks:'Crop marks',printInfo:'Card size: 54 × 85.6 mm<br><br>'+((state.settings.paper==='letter')?'US Letter portrait, 3 × 3 labels, 5 mm spacing.':'A4 portrait, 3 × 3 labels, 5 mm spacing.')+'<br><br><strong>IMPORTANT: Print at 100% / “Actual size”.</strong>',tipsTitle:'06 · Tips',tipLaminate:'Protect stickers with self-adhesive laminating film. The easiest way is to cover the entire A4 sheet just after printing and smooth it out with a scraper.',tipStraight:'For straighter placement: stick the label slightly over the edge of baking paper, then attach just one side first.',watchVideo:'Watch video',morePixelArt:'More pixel art:',makePixelArt:'Create your own pixel art:',single:'Single card',sheet:'A4 sheet',ready:'Ready. Everything stays on your device.',localSaving:'Saving locally …',localSaved:'Saved on this device',localUnavailable:'Local backup unavailable – save a project file',cardArea:'Card {card} · Area {area}',nineCards:'9 labels',typeLabel:'Label',areaLabel:'Area',headerText:'Enter header text',enterText:'Enter text',fontSize:'Font size in pt',bold:'Bold',left:'Left',center:'Center',right:'Right',dragPosition:'Drag text or enter its position in mm. Text snaps at the vertical center of the card. Hold Alt to disable snapping:',deleteText:'Delete text',headerAlignment:'Header alignment',alignHeader:'Align header',top:'Top',middle:'Middle',bottom:'Bottom',automaticColor:'Automatic color ',coverColor:'Cover color ',downloadOriginal:'Download original',removeLibrary:'Remove from library',chooseFormat:'Please use JPEG, PNG, or WebP.',coverImported:'cover(s) imported. Original images are preserved.',importError:'Import error: ',invalidDrop:'This item cannot be imported.',enterHex:'Please enter a valid #RRGGBB color.',projectSaved:'Project saved with all original images.',unknownProject:'Unknown project format.',invalidImage:'Invalid image.',invalidCard:'Invalid card.',invalidFreeAreas:'Invalid free image areas.',invalidHeaderHeight:'Invalid header height.',invalidHeaderAlign:'Invalid vertical header alignment.',invalidHeaderPlacement:'Invalid header placement.',invalidImageSettings:'Invalid image settings.',invalidCrop:'Invalid crop.',invalidArea:'Invalid image area.',invalidText:'Invalid text.',invalidSavedColor:'Invalid saved background color.',invalidPrintSettings:'Invalid print settings.',projectLoaded:'Project loaded successfully.',loadError:'Unable to load project: ',exportError:'Export error: ',oneCover:'Single cover',twoSide:'Two side by side',twoStack:'Two stacked',fourGrid:'Four-image grid',threeStack:'Three stacked',sixGrid:'Six-image grid',eightGrid:'Eight-image grid',freeLayout:'Free layout',downloadLabel:'Download label as PNG',applyEmpty:'Apply to all empty labels',deleteLabel:'Delete label',originalDownloaded:'Original cover downloaded.',labelSaved:'Label {n} saved as PNG at {dpi} dpi.',labelExportError:'Label export error: ',emptyFilled:'empty labels filled.',noEmpty:'No empty labels found.',maxAreas:'You can add up to 32 free image areas.',leftPct:'Left %',topPct:'Top %',widthPct:'Width %',heightPct:'Height %',addCoverFirst:'Add a cover to this area first.',restored:'Your most recently saved sheet was restored.',fontFailed:'An embedded font could not be loaded.'}};
+function tr(key,values={}){const strings={switchToEnglish:'Switch to English',switchToGerman:'Switch to German',reset:'Reset',open:'Open project',save:'Save project',undo:'Undo',export:'Export / Print',coversTitle:'01 · Covers',dropCovers:'Drop covers here',chooseImages:'Choose images',autoFill:'Automatically fill empty labels',layoutTitle:'02 · Layout',addArea:'＋ Add image area',moveArea:'Move image area directly',sharedBackground:'Shared card background',imageTitle:'03 · Edit image',fitMode:'Fit mode',fillMode:'Color Fill · show entire cover',cropMode:'Crop to Fit · fill the area',zoom:'Zoom',resetPosition:'Reset position',crop:'Crop',removeImage:'Remove image',imageHelp:'Drag the image to move it; use the mouse wheel to zoom. Zoom snaps at 100%. Edges and the center snap while moving. Hold Alt to disable snapping. You can adjust the crop at any time.',panImage:'Move image',swapAreas:'Swap areas',backgroundColor:'Background color',autoColor:'Automatic color',sharedHint:'The shared card background takes priority.',textTitle:'04 · Text & Header',enableHeader:'Enable header',placement:'Placement',separateRow:'Separate row · image starts below',overlay:'Over the image',rowHeight:'Row height in mm',freeTextFields:'Free text boxes',addText:'Add text',paperTitle:'05 · Paper & Print',paperSize:'Paper size',smallSize:'Smaller size (0.75 mm border)',roundedCorners:'Rounded corners (3 mm)',cropMarks:'Crop marks',tipsTitle:'06 · Tips',tipLaminate:'Protect stickers with self-adhesive laminating film. The easiest way is to cover the entire A4 sheet just after printing and smooth it out with a scraper.',tipStraight:'For straighter placement: stick the label slightly over the edge of baking paper, then attach just one side first.',watchVideo:'Watch video',morePixelArt:'More pixel art:',makePixelArt:'Create your own pixel art:',oneCover:'Single cover',twoSide:'Two side by side',twoStack:'Two stacked',fourGrid:'Four-image grid',threeStack:'Three stacked',sixGrid:'Six-image grid',eightGrid:'Eight-image grid',freeLayout:'Free layout',leftPct:'Left %',topPct:'Top %',widthPct:'Width %',heightPct:'Height %',area:'Area',textBox:'Text box',headerText:'Enter header text',enterText:'Enter text',fontSize:'Font size in pt',bold:'Bold',left:'Left',center:'Center',right:'Right',customBackground:'Custom background',dragPosition:'Drag text or enter its position in mm. Text snaps at the vertical center of the card. Hold Alt to disable snapping:',deleteText:'Delete text',headerAlignment:'Header alignment',alignHeader:'Align header',top:'Top',middle:'Middle',bottom:'Bottom',cropDialog:'Crop cover',applyCrop:'Apply crop',fullImage:'Full image',cancel:'Cancel',printInfoA4:'Card size: 54 × 85.6 mm<br><br>A4 portrait, 3 × 3 labels, 5 mm spacing.<br><br><strong>IMPORTANT: Print at 100% / “Actual size”.</strong>',printInfoLetter:'Card size: 54 × 85.6 mm<br><br>US Letter, 3 × 3 labels, 5 mm spacing.<br><br><strong>IMPORTANT: Print at 100% / “Actual size”.</strong>',fileFormat:'Please use JPEG, PNG, or WebP.',invalidColor:'Please enter a valid #RRGGBB color.',imageRequired:'Add a cover to this area first.',projectSaved:'Project saved with all original images.',projectLoaded:'Project loaded successfully.',unknownProject:'Unknown project format.',invalidImage:'Invalid image.',invalidCard:'Invalid card.',invalidFreeAreas:'Invalid free image areas.',invalidHeaderHeight:'Invalid header height.',invalidHeaderAlign:'Invalid vertical header alignment.',invalidHeaderPlacement:'Invalid header placement.',invalidImageSettings:'Invalid image settings.',invalidCrop:'Invalid crop.',invalidAreaError:'Invalid image area.',invalidText:'Invalid text.',invalidSavedColor:'Invalid saved background color.',invalidPrintSettings:'Invalid print settings.',restore:'Your most recently saved sheet was restored.',fontFailed:'An embedded font could not be loaded.',printRendering:'Rendering print sheet at full resolution …',printFinished:'Done. Select 100% / Actual size when printing.'};const template=translations.en[key]??strings[key]??key;return template.replace(/\{(\w+)\}/g,(token,name)=>values[name]??token)}
+const translations={en:{edition:'Offline',reset:'Reset',open:'Open project',save:'Save project',undo:'Undo',export:'Export / Print',coversTitle:'01 · Covers',dropCovers:'Drop covers here',chooseImages:'Choose images',autoFill:'Automatically fill empty labels',layoutTitle:'02 · Layout',addArea:'＋ Add image area',moveArea:'Move image area directly',sharedBackground:'Shared card background',imageTitle:'03 · Edit image',fitMode:'Fit mode',fillMode:'Color Fill · show entire cover',cropMode:'Crop to Fit · fill the area',zoom:'Zoom',resetPosition:'Reset position',crop:'Crop',removeImage:'Remove image',imageHelp:'Drag the image to move it; use the mouse wheel to zoom. Zoom snaps at 100%. Edges and the center snap while moving. Hold Alt to disable snapping. You can adjust the crop at any time.',panImage:'Move image',swapAreas:'Swap areas',backgroundColor:'Background color',autoColor:'Automatic color',sharedHint:'The shared card background takes priority.',textTitle:'04 · Text & Header',enableHeader:'Enable header',placement:'Placement',separateRow:'Separate row · image starts below',overlay:'Over the image',rowHeight:'Row height in mm',freeTextFields:'Free text boxes',addText:'Add text',paperTitle:'05 · Paper & Print',paperSize:'Paper size',smallSize:'Smaller size (0.75 mm border)',roundedCorners:'Rounded corners (3 mm)',cropMarks:'Crop marks',printInfo:'Card size: 54 × 85.6 mm<br><br>'+((state.settings.paper==='letter')?'US Letter portrait, 3 × 3 labels, 5 mm spacing.':'A4 portrait, 3 × 3 labels, 5 mm spacing.')+'<br><br><strong>IMPORTANT: Print at 100% / “Actual size”.</strong>',tipsTitle:'06 · Tips',tipLaminate:'Protect stickers with self-adhesive laminating film. The easiest way is to cover the entire A4 sheet just after printing and smooth it out with a scraper.',tipStraight:'For straighter placement: stick the label slightly over the edge of baking paper, then attach just one side first.',watchVideo:'Watch video',morePixelArt:'More pixel art:',makePixelArt:'Create your own pixel art:',single:'Single card',sheet:'A4 sheet',ready:'Ready. Everything stays on your device.',localSaving:'Saving locally …',localSaved:'Saved on this device',localUnavailable:'Local backup unavailable – save a project file',cardArea:'Card {card} · Area {area}',nineCards:'9 labels',typeLabel:'Label',areaLabel:'Area',headerText:'Enter header text',enterText:'Enter text',fontSize:'Font size in pt',bold:'Bold',left:'Left',center:'Center',right:'Right',dragPosition:'Drag text or enter its position in mm. Text snaps at the vertical center of the card. Hold Alt to disable snapping:',deleteText:'Delete text',headerAlignment:'Header alignment',alignHeader:'Align header',top:'Top',middle:'Middle',bottom:'Bottom',automaticColor:'Automatic color ',coverColor:'Cover color ',downloadOriginal:'Download original',removeLibrary:'Remove from library',chooseFormat:'Please use JPEG, PNG, or WebP.',coverImported:'cover(s) imported. Original images are preserved.',importError:'Import error: ',invalidDrop:'This item cannot be imported.',enterHex:'Please enter a valid #RRGGBB color.',projectSaved:'Project saved with all original images.',unknownProject:'Unknown project format.',invalidImage:'Invalid image.',invalidCard:'Invalid card.',invalidFreeAreas:'Invalid free image areas.',invalidHeaderHeight:'Invalid header height.',invalidHeaderAlign:'Invalid vertical header alignment.',invalidHeaderPlacement:'Invalid header placement.',invalidImageSettings:'Invalid image settings.',invalidCrop:'Invalid crop.',invalidArea:'Invalid image area.',invalidText:'Invalid text.',invalidSavedColor:'Invalid saved background color.',invalidPrintSettings:'Invalid print settings.',projectLoaded:'Project loaded successfully.',loadError:'Unable to load project: ',exportError:'Export error: ',oneCover:'Single cover',twoSide:'Two side by side',twoStack:'Two stacked',fourGrid:'Four-image grid',threeStack:'Three stacked',sixGrid:'Six-image grid',eightGrid:'Eight-image grid',freeLayout:'Free layout',downloadLabel:'Download label as PNG',applyEmpty:'Apply to all empty labels',deleteLabel:'Delete label',originalDownloaded:'Original cover downloaded.',labelSaved:'Label {n} saved as PNG at {dpi} dpi.',labelExportError:'Label export error: ',emptyFilled:'empty labels filled.',noEmpty:'No empty labels found.',maxAreas:'You can add up to 32 free image areas.',leftPct:'Left %',topPct:'Top %',widthPct:'Width %',heightPct:'Height %',addCoverFirst:'Add a cover to this area first.',restored:'Your most recently saved sheet was restored.',fontFailed:'An embedded font could not be loaded.'}};
 const languageToggle=$('languageToggle');
 const previewStage=$('stage'),previewPlaceholder=document.createElement('div');
 previewPlaceholder.className='stage-placeholder';previewPlaceholder.setAttribute('aria-hidden','true');
 previewStage.before(previewPlaceholder);
-let previewPinScrollY=null;
+const mobilePreview=matchMedia('(max-width: 700px)');
+const previewToggle=$('previewToggle');
+let previewCollapsed=false;
+function updatePreviewToggle(){
+ const collapsed=mobilePreview.matches&&previewCollapsed;
+ previewStage.classList.toggle('is-collapsed',collapsed);
+ previewStage.parentElement.classList.toggle('preview-collapsed',collapsed);
+ preview.hidden=collapsed;
+ previewToggle.setAttribute('aria-expanded',String(!collapsed));
+ previewToggle.textContent=language==='en'
+  ? (collapsed?'Expand preview':'Collapse preview')
+  : (collapsed?'Vorschau ausklappen':'Vorschau einklappen');
+}
+previewToggle.onclick=()=>{
+ previewCollapsed=!previewCollapsed;
+ updatePreviewToggle();
+ updateMobilePreviewPin();
+ schedulePreviewPaint();
+};
 function updateMobilePreviewPin(){
-  if(!matchMedia('(max-width: 700px)').matches){previewPinScrollY=null;previewStage.classList.remove('is-pinned');previewPlaceholder.classList.remove('is-active');previewPlaceholder.style.height='';return}
-  if(previewPinScrollY===null){const stageTop=previewStage.getBoundingClientRect().top+window.scrollY;if(window.scrollY>=stageTop)previewPinScrollY=stageTop}
-  if(previewPinScrollY!==null&&window.scrollY>=previewPinScrollY){
-    previewPlaceholder.style.height=previewStage.offsetHeight+'px';
-    previewPlaceholder.classList.add('is-active');previewStage.classList.add('is-pinned');
-  }else{
-    previewStage.classList.remove('is-pinned');previewPlaceholder.classList.remove('is-active');previewPlaceholder.style.height='';
-  }
+ const anchor=previewStage.classList.contains('is-pinned')?previewPlaceholder:previewStage;
+ const pin=mobilePreview.matches&&anchor.getBoundingClientRect().top<=0;
+ previewStage.classList.toggle('is-pinned',pin);
+ previewPlaceholder.classList.toggle('is-active',pin);
 }
 window.addEventListener('scroll',updateMobilePreviewPin,{passive:true});
-window.addEventListener('resize',()=>{previewPinScrollY=null;updateMobilePreviewPin()},{passive:true});
+window.addEventListener('resize',()=>{
+ updatePreviewToggle();
+ updateMobilePreviewPin();
+},{passive:true});
 updateMobilePreviewPin();
+const localizedLabels=Array.from(document.querySelectorAll('[data-i18n]'))
+ .filter(el=>el.dataset.i18n!=='printInfo')
+ .map(el=>[el,el.textContent]);
+const localizedAttributes=[
+ ['color','Bereichsfarbe','Area color'],['hex','Hex-Farbe','Hex color'],
+ ['sharedColor','Kartenfarbe','Card color'],['sharedHex','Kartenfarbe Hex','Card color in hex'],
+ ['transfer','Felder tauschen statt Bild verschieben','Swap areas instead of moving the image'],
+ ['textSelect','Textfeld','Text box'],['preview','Karteneditor','Card editor']
+];
+function translateExportDialog(){
+ const english=language==='en',dialog=$('dialog');
+ const paper=state.settings.paper==='letter'?'US Letter':'A4';
+ dialog.querySelector('h2').textContent=english?'Export '+paper:paper+' exportieren';
+ dialog.querySelector('label').textContent=english?'Resolution · also for individual labels':'Auflösung · auch für einzelne Labels';
+ dialog.querySelector('.note').textContent=english
+  ? 'Exact '+paper+' size. The PDF includes a lossless print image and a printing note. Use the three-dot menu to download an individual label.'
+  : 'Exaktes '+paper+'-Format. Die PDF enthält ein verlustfreies Druckbild und einen Druckhinweis. Einzelne Labels kannst du über das Drei-Punkte-Menü herunterladen.';
+ const [width,height]=paperDims();
+ for(const option of $('dpi').options){
+  const dpi=Number(option.value);
+  option.textContent=dpi+' dpi · '+Math.round(width*dpi/25.4)+' × '+Math.round(height*dpi/25.4)+' '+(english?'pixels':'Pixel');
+ }
+}
 function setLanguage(next){
-  language=next==='en'?'en':'de';
-  try{localStorage.setItem(languageKey,language)}catch{}
-  document.documentElement.lang=language;
-  document.querySelectorAll('[data-i18n]').forEach(el=>{
-    const key=el.dataset.i18n;
-    if(language==='en'&&translations.en[key])el.innerHTML=translations.en[key];
-    else if(language==='de'&&el.dataset.deText!==undefined)el.innerHTML=el.dataset.deText;
-  });
-  const english=language==='en';
-  languageToggle.textContent=english?'DE':'EN';
-  languageToggle.setAttribute('aria-label',english?'Switch to German':'Switch to English');
-  languageToggle.title=english?'Switch to German':'Switch to English';
-  $('open').textContent=english?'Open project':'Projekt öffnen';
-  $('save').textContent=english?'Save project':'Projekt speichern';
-  $('reset').textContent=english?'Reset':'Zurücksetzen';
-  $('undo').title=english?'Undo':'Rückgängig';
-  $('export').textContent=english?'Export / Print':'Exportieren / Drucken';
-  $('edition').textContent='Offline';
-  sync();
+ language=next==='en'?'en':'de';
+ try{localStorage.setItem(languageKey,language)}catch{}
+ document.documentElement.lang=language;
+ const english=language==='en';
+ for(const [el,german] of localizedLabels)el.textContent=english?(translations.en[el.dataset.i18n]??german):german;
+ for(const [id,german,englishText] of localizedAttributes)$(id).setAttribute('aria-label',english?englishText:german);
+ languageToggle.textContent=english?'DE':'EN';
+ languageToggle.title=english?'Auf Deutsch wechseln':'Switch to English';
+ languageToggle.setAttribute('aria-label',languageToggle.title);
+ $('open').textContent=english?'Open project':'Projekt öffnen';
+ $('save').textContent=english?'Save project':'Projekt speichern';
+ $('reset').textContent=english?'Reset':'Zurücksetzen';
+ $('undo').title=english?'Undo':'Rückgängig';
+ $('export').textContent=english?'Export / Print':'Exportieren / Drucken';
+ const dialogStrings=[
+  ['#cropDialog h2','Cover zuschneiden','Crop cover'],
+  ['#cropDialog .note','Ziehe ein Rechteck über den gewünschten Bildausschnitt. Der Rest wird ausgeblendet, das Original bleibt erhalten.','Drag a rectangle around the part of the image you want to keep. The rest is hidden; the original stays intact.'],
+  ['#cropApply','Zuschnitt übernehmen','Apply crop'],['#cropFull','Ganzes Bild','Full image'],
+  ['#cropCancel','Abbrechen','Cancel'],['#pdf','PDF speichern','Save PDF'],
+  ['#png','PNG speichern','Save PNG'],['#print','Drucken','Print'],['#close','Schließen','Close']
+ ];
+ for(const [selector,german,englishText] of dialogStrings)document.querySelector(selector).textContent=english?englishText:german;
+ translateExportDialog();
+ updatePreviewToggle();
+ if($('cropDialog').open&&cropDraft)cropNumbers();
+ document.querySelectorAll('[data-layout]').forEach(button=>{
+  button.title=layoutLabel(button.dataset.layout);
+  button.setAttribute('aria-label',button.title);
+ });
+ Array.from($('strip').children).forEach((thumb,i)=>{
+  const label=(english?'Card ':'Karte ')+(i+1);
+  thumb.title=label+(english?' · drag onto another card to swap':' · zum Tauschen auf eine andere Karte ziehen');
+  thumb.setAttribute('aria-label',label);
+  const menu=thumb.querySelector('.more');
+  menu.title=english?'Actions for '+label.toLowerCase():'Aktionen für '+label;
+  menu.setAttribute('aria-label',menu.title);
+ });
+ $('menu').hidden=true;
+ library();
+ showSaveStatus(saveStatus);
+ sync();
 }
 languageToggle.addEventListener('click',()=>setLanguage(language==='de'?'en':'de'));
-document.querySelector('[data-i18n="printInfo"]').dataset.deText='Kartengröße: 54 × 85,6 mm<br><br>'+((state.settings.paper==='letter')?'US Letter, 3 × 3 Labels, 5 mm Abstand.':'A4-Hochformat, 3 × 3 Labels, 5 mm Abstand.')+'<br><br><strong>WICHTIG: Drucken mit 100 % / „Tatsächliche Größe“.</strong>';
-document.querySelectorAll('input[name="paperFormat"]').forEach(r=>r.addEventListener('change',()=>sync()));
-setLanguage((()=>{try{return localStorage.getItem(languageKey)==='en'?'en':'de'}catch{return'de'}})());
-// Reload-safe local storage: IndexedDB for large projects, localStorage as fallback.
-let storageDB=null,storageReady=false,restoring=true,saveTimer=null,latestSnapshot='',savedSnapshot='',saveRunning=false,storageWarning=false;
+// Initialize storage before setLanguage() calls sync() and paint().
+let storageDB=null,restoring=true,latestRecord=null,savedSnapshot='',quickSnapshot='',saveRunning=false;
+let saveStatus='localSaving';
 const saveKey='yoto-label-studio-v2',emergencyKey=saveKey+'-quick';
 function serialize(){return JSON.stringify(state,(k,v)=>k==='_palette'||k==='_paletteKey'?undefined:v)}
-function openDB(){return new Promise((resolve,reject)=>{if(!window.indexedDB)return reject(Error('IndexedDB nicht verfügbar'));let r=indexedDB.open(saveKey,1);r.onupgradeneeded=()=>r.result.createObjectStore('projects');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.onblocked=()=>reject(Error('Speicher blockiert'))})}
-function dbRead(){return new Promise((resolve,reject)=>{let t=storageDB.transaction('projects','readonly'),r=t.objectStore('projects').get('current');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})}
-function dbWrite(value){return new Promise((resolve,reject)=>{let t=storageDB.transaction('projects','readwrite');t.objectStore('projects').put(value,'current');t.oncomplete=resolve;t.onerror=t.onabort=()=>reject(t.error||Error('Lokale Sicherung fehlgeschlagen'))})}
-function queueSave(){if(restoring||!storageReady)return;let snapshot=serialize();if(snapshot===latestSnapshot)return;latestSnapshot=snapshot;$('saveStatus').textContent='Wird lokal gesichert …';try{localStorage.setItem(emergencyKey,JSON.stringify({time:Date.now(),data:snapshot}))}catch{}clearTimeout(saveTimer);saveTimer=setTimeout(flushSave,200)}
-async function flushSave(){clearTimeout(saveTimer);if(restoring||!storageReady||saveRunning||latestSnapshot===savedSnapshot)return;saveRunning=true;let target=latestSnapshot;try{let record={time:Date.now(),data:target};if(storageDB)await dbWrite(record);else localStorage.setItem(saveKey,JSON.stringify(record));savedSnapshot=target;storageWarning=false;$('saveStatus').textContent='Auf diesem Gerät gesichert'}catch(e){storageWarning=true;$('saveStatus').textContent='Lokale Sicherung nicht verfügbar – Projektdatei speichern';}finally{saveRunning=false;if(latestSnapshot!==savedSnapshot&&!storageWarning)queueMicrotask(flushSave)}}
-async function restore(){let candidates=[];try{storageDB=await openDB();let r=await dbRead();if(r)candidates.push(r)}catch{}for(let key of [saveKey,emergencyKey])try{let r=JSON.parse(localStorage.getItem(key));if(r)candidates.push(r)}catch{}candidates.sort((a,b)=>b.time-a.time);let recovered=false;for(let r of candidates){try{let next=validate(JSON.parse(r.data)),map=await hydrate(next);state=next;images=map;recovered=true;break}catch{}}
- state.version=2;restoring=false;storageReady=true;latestSnapshot='';library();sync();if(recovered)message('Dein zuletzt lokal gesicherter Bogen wurde wiederhergestellt.');await flushSave();}
-window.addEventListener('pagehide',()=>{queueSave();flushSave()});document.addEventListener('visibilitychange',()=>{if(document.hidden){queueSave();flushSave()}});
-window.addEventListener('beforeunload',e=>{if(latestSnapshot!==savedSnapshot&&latestSnapshot){e.preventDefault();e.returnValue=''}});
+function showSaveStatus(key){
+ saveStatus=key;
+ $('saveStatus').textContent=language==='en'?(key==='localIdle'?'Changes are saved on this device':translations.en[key]):({
+  localSaving:'Lokale Sicherung läuft …', localIdle:'Änderungen werden lokal gesichert',
+  localSaved:'Auf diesem Gerät gesichert',
+  localUnavailable:'Lokale Sicherung nicht verfügbar – Projektdatei speichern'
+ })[key];
+}
+function openDB(){
+ return new Promise((resolve,reject)=>{
+  const request=indexedDB.open(saveKey,1);
+  request.onupgradeneeded=()=>request.result.createObjectStore('projects');
+  request.onsuccess=()=>resolve(request.result);
+  request.onerror=()=>reject(request.error);
+  request.onblocked=()=>reject(Error('Speicher blockiert'));
+ });
+}
+function dbRead(){
+ return new Promise((resolve,reject)=>{
+  const request=storageDB.transaction('projects').objectStore('projects').get('current');
+  request.onsuccess=()=>resolve(request.result);
+  request.onerror=()=>reject(request.error);
+ });
+}
+function dbWrite(record){
+ return new Promise((resolve,reject)=>{
+  const transaction=storageDB.transaction('projects','readwrite');
+  transaction.objectStore('projects').put(record,'current');
+  transaction.oncomplete=resolve;
+  transaction.onabort=()=>reject(transaction.error);
+ });
+}
+function queueSave(){
+ if(restoring)return;
+ const data=serialize();
+ if(data===latestRecord?.data)return;
+ latestRecord={time:Math.max(Date.now(),(latestRecord?.time||0)+1),data};
+ try{
+  localStorage.setItem(emergencyKey,JSON.stringify(latestRecord));
+  quickSnapshot=data;
+ }catch{}
+ showSaveStatus(quickSnapshot===data?'localSaved':'localSaving');
+ flushSave();
+}
+async function flushSave(){
+ if(restoring||saveRunning||!latestRecord||latestRecord.data===savedSnapshot)return;
+ const record=latestRecord;
+ saveRunning=true;
+ try{
+  if(storageDB)await dbWrite(record);
+  else if(quickSnapshot!==record.data)localStorage.setItem(saveKey,JSON.stringify(record));
+  savedSnapshot=record.data;
+ }catch{}
+ finally{
+  saveRunning=false;
+  if(latestRecord!==record)flushSave();
+  else showSaveStatus(savedSnapshot===record.data||quickSnapshot===record.data?'localSaved':'localUnavailable');
+ }
+}
+async function restore(){
+ const candidates=[];
+ try{
+  storageDB=await openDB();
+  const record=await dbRead();
+  if(record)candidates.push(record);
+ }catch{}
+ for(const key of [saveKey,emergencyKey]){
+  try{
+   const record=JSON.parse(localStorage.getItem(key));
+   if(record)candidates.push(record);
+  }catch{}
+ }
+ candidates.sort((a,b)=>b.time-a.time);
+ let recovered=null;
+ for(const record of candidates){
+  try{
+   const next=validate(JSON.parse(record.data)),map=await hydrate(next);
+   state=next;
+   images=map;
+   recovered=record;
+   break;
+  }catch{}
+ }
+ library();
+ sync();
+ const data=serialize();
+ latestRecord={time:recovered?.time||0,data};
+ if(recovered)savedSnapshot=data;
+ // Keep existing backups intact until the user actually changes the project.
+ showSaveStatus(recovered?'localSaved':candidates.length?'localUnavailable':'localIdle');
+ restoring=false;
+ document.querySelectorAll('header,main').forEach(el=>el.inert=false);
+ if(recovered)message('Dein zuletzt lokal gesicherter Bogen wurde wiederhergestellt.');
+}
+window.addEventListener('pagehide',()=>{queueSave();flushSave()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){queueSave();flushSave()}});
+window.addEventListener('beforeunload',e=>{
+ const data=latestRecord?.data;
+ if(data&&latestRecord.time>0&&data!==savedSnapshot&&data!==quickSnapshot){
+  e.preventDefault();
+  e.returnValue='';
+ }
+});
 new ResizeObserver(()=>requestAnimationFrame(paint)).observe($('stage'));
 Promise.all([document.fonts.load('16px Chewy'),document.fonts.load('16px \"Montserrat Black\"')]).then(()=>paint()).catch(()=>message('Eine eingebettete Schrift konnte nicht geladen werden.')); 
-state.version=2;sync();restore();
+state.version=2;
+document.querySelectorAll('header,main').forEach(el=>el.inert=true);
+setLanguage((()=>{try{return localStorage.getItem(languageKey)==='en'?'en':'de'}catch{return'de'}})());
+restore();
 
 </script>
 </html>
