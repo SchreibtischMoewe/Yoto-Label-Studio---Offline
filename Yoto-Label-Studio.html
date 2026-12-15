@@ -489,22 +489,23 @@ preview.ondragstart=e=>{
  if(!source){e.preventDefault();return}
  e.dataTransfer.effectAllowed='move';
  e.dataTransfer.setData('text/plain',JSON.stringify({source}));
+ setFieldDragImage(e,source);
  if(sheet){
-  setSheetFieldDragImage(e,source);
   sheetSwapSource=source;
   schedulePreviewPaint();
  }
 };
-function setSheetFieldDragImage(event,source){
- const [cardX,cardY,w,h]=placement(source.card);
+function setFieldDragImage(event,source){
+ const [w,h]=dims();
+ const [cardX,cardY]=sheet?placement(source.card):[0,0];
  const [left,top,width,height]=areas(state.cards[source.card],w,h)[source.field];
- const [paperWidth,paperHeight]=paperDims();
+ const [viewWidth,viewHeight]=sheet?paperDims():[w,h];
  const rect=preview.getBoundingClientRect();
- const cssX=rect.width/paperWidth,cssY=rect.height/paperHeight;
+ const cssX=rect.width/viewWidth,cssY=rect.height/viewHeight;
  const image=document.createElement('canvas');
  image.width=Math.max(1,Math.round(width*cssX));
  image.height=Math.max(1,Math.round(height*cssY));
- const bitmapX=preview.width/paperWidth,bitmapY=preview.height/paperHeight;
+ const bitmapX=preview.width/viewWidth,bitmapY=preview.height/viewHeight;
  image.getContext('2d').drawImage(preview,
   (cardX+left)*bitmapX,(cardY+top)*bitmapY,width*bitmapX,height*bitmapY,
   0,0,image.width,image.height);
